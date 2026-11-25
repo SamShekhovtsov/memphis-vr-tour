@@ -1,0 +1,2 @@
+(async()=>{const {people,camera}=window.memphisDistrictQA,p=people[4],V=camera.position.constructor,foot=p.root.getAbsolutePosition(),target=foot.add(new V(0,.85,0));camera.position.copyFrom(target.add(p.facing().scale(3.2)).add(new V(.25,.10,0)));camera.setTarget(target);camera.fov=.65;for(let i=0;i<30;i++)await new Promise(requestAnimationFrame);return {name:p.root.name,root:foot.asArray(),camera:camera.position.asArray(),target:target.asArray(),fov:camera.fov};})()
+

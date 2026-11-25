@@ -1,5 +1,5 @@
 import { createImageQualityControls } from "./ImageQuality";
-import { DefaultRenderingPipeline, ImageProcessingConfiguration, Scene, Camera, ShadowGenerator } from "@babylonjs/core";
+import { DefaultRenderingPipeline, ImageProcessingConfiguration, Scene, Camera, ShadowGenerator, Color3, HemisphericLight, DirectionalLight } from "@babylonjs/core";
 import daylight from "../../../../content/scene-data/hero-street.daylight.json";
 import finish from "../../../../content/scene-data/hero-street.finish-lighting.json";
 
@@ -22,6 +22,14 @@ export function configureRendering(scene: Scene, camera: Camera, tier: string) {
     scene.fogDensity = finish.fogDensity;
     const sky = scene.getLightByName("skyLight");
     if (sky) sky.intensity = finish.skyFillIntensity;
+    // One shared calibration across the tour; reuse the existing light count,
+    // irradiance maps and contact-shadow pass rather than adding fill lights.
+    if (sky instanceof HemisphericLight) {
+      sky.diffuse = Color3.FromHexString(finish.peopleSkyColor);
+      sky.groundColor = Color3.FromHexString(finish.peopleGroundColor);
+    }
+    const peopleSun = scene.getLightByName("lowGoldSun");
+    if (peopleSun instanceof DirectionalLight) peopleSun.diffuse = Color3.FromHexString(finish.peopleSunColor);
     const shadowMapSize = headset || tier === "performance" ? 1024 : 2048;
     const shadows = scene.getLightByName("lowGoldSun")?.getShadowGenerator();
     const softShadows = !headset && tier === "cinematic";

@@ -1,11 +1,12 @@
+import {garmentExpected,garmentRead} from './lib/garment-finish-revision.mjs';
 import fs from 'node:fs';import assert from 'node:assert/strict';import {createHash} from 'node:crypto';
 import {artRevision as revision} from './lib/character-art-revision.mjs';
 const sha=b=>createHash('sha256').update(b).digest('hex'),index=JSON.parse(fs.readFileSync('content/source-assets/character-art-baseline/index.json'));
 const permitted=new Set(['tools/lib/purposeful-life-revision.mjs','tools/validate-purposeful-life.mjs','tools/validate-character-materials.mjs','apps/web-tour/public/assets/authored/people/manifest.json','apps/web-tour/public/assets/authored/people/crowd/manifest.json',...['male','female'].flatMap(s=>['apps/web-tour/public/assets/authored/people/hero_'+s+'.glb',...[1,2].flatMap(l=>['apps/web-tour/public/assets/authored/people/crowd/hero_'+s+'_lod'+l+'.glb','content/source-assets/characters/crowd-'+s+'-lod'+l+'.blend'])])]);
 assert.deepEqual(new Set(Object.keys(index)),permitted);
-for(const [f,r]of Object.entries(revision.files)){assert.ok(permitted.has(f));assert.equal(sha(fs.readFileSync(f)),r.afterRaw,f);assert.equal(sha(fs.readFileSync(r.baseline)),r.beforeRaw,r.baseline);}
-for(const [f,hash]of Object.entries(revision.artifacts??{}))assert.equal(sha(fs.readFileSync(f)),hash,'Unrecorded authoring artifact: '+f);
-function glb(path){const bytes=fs.readFileSync(path),n=bytes.readUInt32LE(12),j=JSON.parse(bytes.subarray(20,20+n)),bin=bytes.subarray(28+n);const array=i=>{const a=j.accessors[i],v=j.bufferViews[a.bufferView],width={SCALAR:1,VEC2:2,VEC3:3,VEC4:4,MAT4:16}[a.type],size={5126:4,5125:4,5123:2,5121:1}[a.componentType];assert.ok(!v.byteStride);return Array.from({length:a.count},(_,row)=>Array.from({length:width},(_,k)=>{const p=(v.byteOffset??0)+(a.byteOffset??0)+(row*width+k)*size;return a.componentType===5126?bin.readFloatLE(p):size===4?bin.readUInt32LE(p):size===2?bin.readUInt16LE(p):bin[p];}));};return {j,array,primitive:name=>j.meshes.find(m=>m.name===name).primitives[0]};}
+for(const [f,r]of Object.entries(revision.files)){assert.ok(permitted.has(f));assert.equal(sha(fs.readFileSync(f)),garmentExpected(f,r.afterRaw),f);assert.equal(sha(fs.readFileSync(r.baseline)),r.beforeRaw,r.baseline);}
+for(const [f,hash]of Object.entries(revision.artifacts??{}))assert.equal(sha(fs.readFileSync(f)),garmentExpected(f,hash),'Unrecorded authoring artifact: '+f);
+function glb(path){const bytes=garmentRead(path),n=bytes.readUInt32LE(12),j=JSON.parse(bytes.subarray(20,20+n)),bin=bytes.subarray(28+n);const array=i=>{const a=j.accessors[i],v=j.bufferViews[a.bufferView],width={SCALAR:1,VEC2:2,VEC3:3,VEC4:4,MAT4:16}[a.type],size={5126:4,5125:4,5123:2,5121:1}[a.componentType];assert.ok(!v.byteStride);return Array.from({length:a.count},(_,row)=>Array.from({length:width},(_,k)=>{const p=(v.byteOffset??0)+(a.byteOffset??0)+(row*width+k)*size;return a.componentType===5126?bin.readFloatLE(p):size===4?bin.readUInt32LE(p):size===2?bin.readUInt16LE(p):bin[p];}));};return {j,array,primitive:name=>j.meshes.find(m=>m.name===name).primitives[0]};}
 const audit=JSON.parse(fs.readFileSync('content/source-assets/characters/character-art-audit.json'));
 for(const sex of ['male','female']){
  const file='apps/web-tour/public/assets/authored/people/hero_'+sex+'.glb',before=glb(index[file]),after=glb(file),report=audit.find(r=>r.sex===sex);
@@ -55,6 +56,6 @@ for(const sex of ['male','female']){
 }
 const topology=JSON.parse(fs.readFileSync('content/source-assets/characters/character-art-reference-topology.json'));
 for(const r of topology){assert.equal(r.boundaryEdges,0);assert.equal(sha(fs.readFileSync('content/source-assets/characters/character-art-reference-'+r.sex+'.glb')),r.sha256);assert.equal(sha(fs.readFileSync('content/source-assets/characters/'+r.sex+'.glb')),r.sourceSha256);}
-const lods=JSON.parse(fs.readFileSync('apps/web-tour/public/assets/authored/people/crowd/manifest.json'));
-for(const r of lods.assets){assert.equal(sha(fs.readFileSync(r.file)),r.sha256);assert.equal(sha(fs.readFileSync('apps/web-tour/public/assets/authored/people/hero_'+r.sex+'.glb')),r.sourceSha256);}
+const lods=JSON.parse(garmentRead('apps/web-tour/public/assets/authored/people/crowd/manifest.json'));
+for(const r of lods.assets){assert.equal(sha(garmentRead(r.file)),r.sha256);assert.equal(sha(garmentRead('apps/web-tour/public/assets/authored/people/hero_'+r.sex+'.glb')),r.sourceSha256);}
 console.log('Character-art revision integrity passed; LODs match current reference assets');

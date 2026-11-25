@@ -88,3 +88,10 @@
 /tools/.character-action-benchmark-*.mjs
 /tools/.capture-character-actions-motion.mjs
 /tools/.encode-character-actions-motion.py
+
+# Raw garment captures are archived losslessly with the comparison report.
+/docs/design/screenshots/*garment*.json
+/tools/.garment-*.log
+/tools/.garment-benchmark-*.mjs
+/tools/.capture-garment-motion.mjs
+/tools/.encode-garment-motion.py

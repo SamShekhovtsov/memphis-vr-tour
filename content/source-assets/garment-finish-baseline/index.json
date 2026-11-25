@@ -1,0 +1,18 @@
+{
+  "apps/web-tour/public/assets/authored/people/hero_female.glb": "content/source-assets/garment-finish-baseline/0.glb",
+  "apps/web-tour/public/assets/authored/people/crowd/hero_female_lod1.glb": "content/source-assets/garment-finish-baseline/1.glb",
+  "apps/web-tour/public/assets/authored/people/crowd/hero_female_lod2.glb": "content/source-assets/garment-finish-baseline/2.glb",
+  "apps/web-tour/public/assets/authored/people/hero_male.glb": "content/source-assets/garment-finish-baseline/3.glb",
+  "apps/web-tour/public/assets/authored/people/crowd/hero_male_lod1.glb": "content/source-assets/garment-finish-baseline/4.glb",
+  "apps/web-tour/public/assets/authored/people/crowd/hero_male_lod2.glb": "content/source-assets/garment-finish-baseline/5.glb",
+  "apps/web-tour/public/assets/authored/people/manifest.json": "content/source-assets/garment-finish-baseline/6.snapshot",
+  "apps/web-tour/public/assets/authored/people/crowd/manifest.json": "content/source-assets/garment-finish-baseline/7.snapshot",
+  "content/scene-data/hero-street.daylight.json": "content/source-assets/garment-finish-baseline/8.snapshot",
+  "content/scene-data/hero-street.finish-lighting.json": "content/source-assets/garment-finish-baseline/9.snapshot",
+  "apps/web-tour/src/scene/MemphisWhiteWallsScene.ts": "content/source-assets/garment-finish-baseline/10.snapshot",
+  "tools/lib/character-action-revision.mjs": "content/source-assets/garment-finish-baseline/11.snapshot",
+  "tools/validate-character-actions.mjs": "content/source-assets/garment-finish-baseline/12.snapshot",
+  "tools/validate-character-art.mjs": "content/source-assets/garment-finish-baseline/13.snapshot",
+  "apps/web-tour/src/scene/RenderingTiers.ts": "content/source-assets/garment-finish-baseline/14.snapshot",
+  "tools/validate-street-finish.mjs": "content/source-assets/garment-finish-baseline/15.snapshot"
+}

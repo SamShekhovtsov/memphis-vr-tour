@@ -1,0 +1,117 @@
+{
+  "license": "Derived from existing CC0 anatomy and project-authored surfaces; see characters/PROVENANCE.md",
+  "assets": [
+    {
+      "sex": "female",
+      "level": 1,
+      "ratio": 0.28,
+      "skinWeightAudit": [
+        {
+          "mesh": "base",
+          "p99ErrorMetres": 4.893988190103118e-05,
+          "maxErrorMetres": 0.0013975896056313895,
+          "fourInfluences": true
+        },
+        {
+          "mesh": "linen-bodice",
+          "p99ErrorMetres": 0.0014036429669974765,
+          "maxErrorMetres": 0.002665734042122677,
+          "fourInfluences": false
+        },
+        {
+          "mesh": "wrapped-linen",
+          "p99ErrorMetres": 0.0031927043939974087,
+          "maxErrorMetres": 0.02774706326412892,
+          "fourInfluences": false
+        }
+      ],
+      "beforeTriangles": 28512,
+      "afterTriangles": 8039,
+      "sourceSha256": "985def4de429f3895f5f3b22a7ed6323d15412bb35159ea27ae3ca2e0a615509",
+      "sha256": "830821a5ec79501a98a56c389780b44533d7f01cc23663bd2fb05e0f7496cf28",
+      "file": "apps/web-tour/public/assets/authored/people/crowd/hero_female_lod1.glb",
+      "blend": "content/source-assets/characters/crowd-female-lod1.blend"
+    },
+    {
+      "sex": "female",
+      "level": 2,
+      "ratio": 0.06,
+      "skinWeightAudit": [
+        {
+          "mesh": "base",
+          "p99ErrorMetres": 0.000302589411557482,
+          "maxErrorMetres": 0.0038455150453500383,
+          "fourInfluences": true
+        },
+        {
+          "mesh": "linen-bodice",
+          "p99ErrorMetres": 0.002070716983670281,
+          "maxErrorMetres": 0.004083223450854899,
+          "fourInfluences": false
+        },
+        {
+          "mesh": "wrapped-linen",
+          "p99ErrorMetres": 0.008663797755167475,
+          "maxErrorMetres": 0.020900893017468617,
+          "fourInfluences": false
+        }
+      ],
+      "beforeTriangles": 28512,
+      "afterTriangles": 1783,
+      "sourceSha256": "985def4de429f3895f5f3b22a7ed6323d15412bb35159ea27ae3ca2e0a615509",
+      "sha256": "0a0f67297c294578146125df39db2a0550ed7cb536e960617cd542cbc9147f1c",
+      "file": "apps/web-tour/public/assets/authored/people/crowd/hero_female_lod2.glb",
+      "blend": "content/source-assets/characters/crowd-female-lod2.blend"
+    },
+    {
+      "sex": "male",
+      "level": 1,
+      "ratio": 0.28,
+      "skinWeightAudit": [
+        {
+          "mesh": "base",
+          "p99ErrorMetres": 0.00014969060267898827,
+          "maxErrorMetres": 0.003048502749003902,
+          "fourInfluences": true
+        },
+        {
+          "mesh": "wrapped-linen",
+          "p99ErrorMetres": 2.4088412646490515e-05,
+          "maxErrorMetres": 0.001566555920254516,
+          "fourInfluences": false
+        }
+      ],
+      "beforeTriangles": 29544,
+      "afterTriangles": 8328,
+      "sourceSha256": "79ce30aa896aa6a1500c829a213b85d4c7ed109f15e220b62cbd08bff9f41fdc",
+      "sha256": "7b47738e11ba0efa6c965816d251bc2cd81d7ebdad40c9e04fc82528c7fd44f5",
+      "file": "apps/web-tour/public/assets/authored/people/crowd/hero_male_lod1.glb",
+      "blend": "content/source-assets/characters/crowd-male-lod1.blend"
+    },
+    {
+      "sex": "male",
+      "level": 2,
+      "ratio": 0.06,
+      "skinWeightAudit": [
+        {
+          "mesh": "base",
+          "p99ErrorMetres": 0.0005113747131534622,
+          "maxErrorMetres": 0.0042577181863518825,
+          "fourInfluences": true
+        },
+        {
+          "mesh": "wrapped-linen",
+          "p99ErrorMetres": 1.386771063969036e-07,
+          "maxErrorMetres": 0.0001668697478944071,
+          "fourInfluences": false
+        }
+      ],
+      "beforeTriangles": 29544,
+      "afterTriangles": 1846,
+      "sourceSha256": "79ce30aa896aa6a1500c829a213b85d4c7ed109f15e220b62cbd08bff9f41fdc",
+      "sha256": "1959e3eba630526923c0121149da2a21282204596164ecd4b6f0a1b45f838e55",
+      "file": "apps/web-tour/public/assets/authored/people/crowd/hero_male_lod2.glb",
+      "blend": "content/source-assets/characters/crowd-male-lod2.blend"
+    }
+  ]
+}

@@ -1,0 +1,1020 @@
+[
+  {
+    "sex": "female",
+    "boneNames": [
+      "root",
+      "pelvis.L",
+      "upperleg01.L",
+      "upperleg02.L",
+      "lowerleg01.L",
+      "lowerleg02.L",
+      "foot.L",
+      "toe1-1.L",
+      "toe1-2.L",
+      "toe2-1.L",
+      "toe2-2.L",
+      "toe2-3.L",
+      "toe3-1.L",
+      "toe3-2.L",
+      "toe3-3.L",
+      "toe4-1.L",
+      "toe4-2.L",
+      "toe4-3.L",
+      "toe5-1.L",
+      "toe5-2.L",
+      "toe5-3.L",
+      "pelvis.R",
+      "upperleg01.R",
+      "upperleg02.R",
+      "lowerleg01.R",
+      "lowerleg02.R",
+      "foot.R",
+      "toe1-1.R",
+      "toe1-2.R",
+      "toe2-1.R",
+      "toe2-2.R",
+      "toe2-3.R",
+      "toe3-1.R",
+      "toe3-2.R",
+      "toe3-3.R",
+      "toe4-1.R",
+      "toe4-2.R",
+      "toe4-3.R",
+      "toe5-1.R",
+      "toe5-2.R",
+      "toe5-3.R",
+      "spine05",
+      "spine04",
+      "spine03",
+      "spine02",
+      "breast.L",
+      "breast.R",
+      "spine01",
+      "clavicle.L",
+      "shoulder01.L",
+      "upperarm01.L",
+      "upperarm02.L",
+      "lowerarm01.L",
+      "lowerarm02.L",
+      "wrist.L",
+      "finger1-1.L",
+      "finger1-2.L",
+      "finger1-3.L",
+      "metacarpal1.L",
+      "finger2-1.L",
+      "finger2-2.L",
+      "finger2-3.L",
+      "metacarpal2.L",
+      "finger3-1.L",
+      "finger3-2.L",
+      "finger3-3.L",
+      "metacarpal3.L",
+      "finger4-1.L",
+      "finger4-2.L",
+      "finger4-3.L",
+      "metacarpal4.L",
+      "finger5-1.L",
+      "finger5-2.L",
+      "finger5-3.L",
+      "clavicle.R",
+      "shoulder01.R",
+      "upperarm01.R",
+      "upperarm02.R",
+      "lowerarm01.R",
+      "lowerarm02.R",
+      "wrist.R",
+      "finger1-1.R",
+      "finger1-2.R",
+      "finger1-3.R",
+      "metacarpal1.R",
+      "finger2-1.R",
+      "finger2-2.R",
+      "finger2-3.R",
+      "metacarpal2.R",
+      "finger3-1.R",
+      "finger3-2.R",
+      "finger3-3.R",
+      "metacarpal3.R",
+      "finger4-1.R",
+      "finger4-2.R",
+      "finger4-3.R",
+      "metacarpal4.R",
+      "finger5-1.R",
+      "finger5-2.R",
+      "finger5-3.R",
+      "neck01",
+      "neck02",
+      "neck03",
+      "head",
+      "jaw",
+      "special04",
+      "oris02",
+      "oris01",
+      "oris06.L",
+      "oris07.L",
+      "oris06.R",
+      "oris07.R",
+      "tongue00",
+      "tongue01",
+      "tongue02",
+      "tongue03",
+      "tongue04",
+      "tongue07.L",
+      "tongue07.R",
+      "tongue06.L",
+      "tongue06.R",
+      "tongue05.L",
+      "tongue05.R",
+      "levator02.L",
+      "levator03.L",
+      "levator04.L",
+      "levator05.L",
+      "levator02.R",
+      "levator03.R",
+      "levator04.R",
+      "levator05.R",
+      "special01",
+      "oris04.L",
+      "oris03.L",
+      "oris04.R",
+      "oris03.R",
+      "oris06",
+      "oris05",
+      "special03",
+      "levator06.L",
+      "levator06.R",
+      "special06.L",
+      "special05.L",
+      "eye.L",
+      "orbicularis03.L",
+      "orbicularis04.L",
+      "special06.R",
+      "special05.R",
+      "eye.R",
+      "orbicularis03.R",
+      "orbicularis04.R",
+      "temporalis01.L",
+      "oculi02.L",
+      "oculi01.L",
+      "temporalis01.R",
+      "oculi02.R",
+      "oculi01.R",
+      "temporalis02.L",
+      "risorius02.L",
+      "risorius03.L",
+      "temporalis02.R",
+      "risorius02.R",
+      "risorius03.R"
+    ],
+    "matrixFloatsPerPose": 2624,
+    "poses": [
+      {
+        "name": "walk-0",
+        "row": 0
+      },
+      {
+        "name": "walk-8",
+        "row": 8
+      },
+      {
+        "name": "walk-16",
+        "row": 16
+      },
+      {
+        "name": "walk-24",
+        "row": 24
+      },
+      {
+        "name": "walk-32",
+        "row": 32
+      },
+      {
+        "name": "walk-40",
+        "row": 40
+      },
+      {
+        "name": "walk-48",
+        "row": 48
+      },
+      {
+        "name": "walk-56",
+        "row": 56
+      },
+      {
+        "name": "idle-0",
+        "row": 384
+      },
+      {
+        "name": "idle-8",
+        "row": 392
+      },
+      {
+        "name": "idle-16",
+        "row": 400
+      },
+      {
+        "name": "idle-24",
+        "row": 408
+      },
+      {
+        "name": "idle-32",
+        "row": 416
+      },
+      {
+        "name": "idle-40",
+        "row": 424
+      },
+      {
+        "name": "idle-48",
+        "row": 432
+      },
+      {
+        "name": "idle-56",
+        "row": 440
+      },
+      {
+        "name": "inspect-0",
+        "row": 592
+      },
+      {
+        "name": "inspect-4",
+        "row": 596
+      },
+      {
+        "name": "inspect-8",
+        "row": 600
+      },
+      {
+        "name": "inspect-12",
+        "row": 604
+      },
+      {
+        "name": "inspect-16",
+        "row": 608
+      },
+      {
+        "name": "inspect-20",
+        "row": 612
+      },
+      {
+        "name": "inspect-24",
+        "row": 616
+      },
+      {
+        "name": "inspect-28",
+        "row": 620
+      },
+      {
+        "name": "inspect-32",
+        "row": 624
+      },
+      {
+        "name": "inspect-36",
+        "row": 628
+      },
+      {
+        "name": "inspect-40",
+        "row": 632
+      },
+      {
+        "name": "inspect-44",
+        "row": 636
+      },
+      {
+        "name": "work-0",
+        "row": 784
+      },
+      {
+        "name": "work-4",
+        "row": 788
+      },
+      {
+        "name": "work-8",
+        "row": 792
+      },
+      {
+        "name": "work-12",
+        "row": 796
+      },
+      {
+        "name": "work-16",
+        "row": 800
+      },
+      {
+        "name": "work-20",
+        "row": 804
+      },
+      {
+        "name": "work-24",
+        "row": 808
+      },
+      {
+        "name": "work-28",
+        "row": 812
+      },
+      {
+        "name": "work-32",
+        "row": 816
+      },
+      {
+        "name": "work-36",
+        "row": 820
+      },
+      {
+        "name": "work-40",
+        "row": 824
+      },
+      {
+        "name": "work-44",
+        "row": 828
+      },
+      {
+        "name": "rest-0",
+        "row": 976
+      },
+      {
+        "name": "rest-4",
+        "row": 980
+      },
+      {
+        "name": "rest-8",
+        "row": 984
+      },
+      {
+        "name": "rest-12",
+        "row": 988
+      },
+      {
+        "name": "rest-16",
+        "row": 992
+      },
+      {
+        "name": "rest-20",
+        "row": 996
+      },
+      {
+        "name": "rest-24",
+        "row": 1000
+      },
+      {
+        "name": "rest-28",
+        "row": 1004
+      },
+      {
+        "name": "rest-32",
+        "row": 1008
+      },
+      {
+        "name": "rest-36",
+        "row": 1012
+      },
+      {
+        "name": "rest-40",
+        "row": 1016
+      },
+      {
+        "name": "rest-44",
+        "row": 1020
+      },
+      {
+        "name": "socialize-0",
+        "row": 1168
+      },
+      {
+        "name": "socialize-4",
+        "row": 1172
+      },
+      {
+        "name": "socialize-8",
+        "row": 1176
+      },
+      {
+        "name": "socialize-12",
+        "row": 1180
+      },
+      {
+        "name": "socialize-16",
+        "row": 1184
+      },
+      {
+        "name": "socialize-20",
+        "row": 1188
+      },
+      {
+        "name": "socialize-24",
+        "row": 1192
+      },
+      {
+        "name": "socialize-28",
+        "row": 1196
+      },
+      {
+        "name": "socialize-32",
+        "row": 1200
+      },
+      {
+        "name": "socialize-36",
+        "row": 1204
+      },
+      {
+        "name": "socialize-40",
+        "row": 1208
+      },
+      {
+        "name": "socialize-44",
+        "row": 1212
+      },
+      {
+        "name": "half-inspect-0",
+        "row": 496
+      },
+      {
+        "name": "half-inspect-12",
+        "row": 508
+      },
+      {
+        "name": "half-inspect-24",
+        "row": 520
+      },
+      {
+        "name": "half-inspect-36",
+        "row": 532
+      },
+      {
+        "name": "half-work-0",
+        "row": 688
+      },
+      {
+        "name": "half-work-12",
+        "row": 700
+      },
+      {
+        "name": "half-work-24",
+        "row": 712
+      },
+      {
+        "name": "half-work-36",
+        "row": 724
+      },
+      {
+        "name": "half-rest-0",
+        "row": 880
+      },
+      {
+        "name": "half-rest-12",
+        "row": 892
+      },
+      {
+        "name": "half-rest-24",
+        "row": 904
+      },
+      {
+        "name": "half-rest-36",
+        "row": 916
+      },
+      {
+        "name": "half-socialize-0",
+        "row": 1072
+      },
+      {
+        "name": "half-socialize-12",
+        "row": 1084
+      },
+      {
+        "name": "half-socialize-24",
+        "row": 1096
+      },
+      {
+        "name": "half-socialize-36",
+        "row": 1108
+      },
+      {
+        "name": "live-Carrier-40",
+        "row": null
+      },
+      {
+        "name": "live-Carrier-65",
+        "row": null
+      },
+      {
+        "name": "live-Carrier-120",
+        "row": null
+      }
+    ],
+    "file": "female-approved-poses.f32",
+    "sha256": "75cad17cdacaa8f63f58da060b3f6dba7b03e8a37f181d648e75492980c6be8d"
+  },
+  {
+    "sex": "male",
+    "boneNames": [
+      "root",
+      "pelvis.L",
+      "upperleg01.L",
+      "upperleg02.L",
+      "lowerleg01.L",
+      "lowerleg02.L",
+      "foot.L",
+      "toe1-1.L",
+      "toe1-2.L",
+      "toe2-1.L",
+      "toe2-2.L",
+      "toe2-3.L",
+      "toe3-1.L",
+      "toe3-2.L",
+      "toe3-3.L",
+      "toe4-1.L",
+      "toe4-2.L",
+      "toe4-3.L",
+      "toe5-1.L",
+      "toe5-2.L",
+      "toe5-3.L",
+      "pelvis.R",
+      "upperleg01.R",
+      "upperleg02.R",
+      "lowerleg01.R",
+      "lowerleg02.R",
+      "foot.R",
+      "toe1-1.R",
+      "toe1-2.R",
+      "toe2-1.R",
+      "toe2-2.R",
+      "toe2-3.R",
+      "toe3-1.R",
+      "toe3-2.R",
+      "toe3-3.R",
+      "toe4-1.R",
+      "toe4-2.R",
+      "toe4-3.R",
+      "toe5-1.R",
+      "toe5-2.R",
+      "toe5-3.R",
+      "spine05",
+      "spine04",
+      "spine03",
+      "spine02",
+      "breast.L",
+      "breast.R",
+      "spine01",
+      "clavicle.L",
+      "shoulder01.L",
+      "upperarm01.L",
+      "upperarm02.L",
+      "lowerarm01.L",
+      "lowerarm02.L",
+      "wrist.L",
+      "finger1-1.L",
+      "finger1-2.L",
+      "finger1-3.L",
+      "metacarpal1.L",
+      "finger2-1.L",
+      "finger2-2.L",
+      "finger2-3.L",
+      "metacarpal2.L",
+      "finger3-1.L",
+      "finger3-2.L",
+      "finger3-3.L",
+      "metacarpal3.L",
+      "finger4-1.L",
+      "finger4-2.L",
+      "finger4-3.L",
+      "metacarpal4.L",
+      "finger5-1.L",
+      "finger5-2.L",
+      "finger5-3.L",
+      "clavicle.R",
+      "shoulder01.R",
+      "upperarm01.R",
+      "upperarm02.R",
+      "lowerarm01.R",
+      "lowerarm02.R",
+      "wrist.R",
+      "finger1-1.R",
+      "finger1-2.R",
+      "finger1-3.R",
+      "metacarpal1.R",
+      "finger2-1.R",
+      "finger2-2.R",
+      "finger2-3.R",
+      "metacarpal2.R",
+      "finger3-1.R",
+      "finger3-2.R",
+      "finger3-3.R",
+      "metacarpal3.R",
+      "finger4-1.R",
+      "finger4-2.R",
+      "finger4-3.R",
+      "metacarpal4.R",
+      "finger5-1.R",
+      "finger5-2.R",
+      "finger5-3.R",
+      "neck01",
+      "neck02",
+      "neck03",
+      "head",
+      "jaw",
+      "special04",
+      "oris02",
+      "oris01",
+      "oris06.L",
+      "oris07.L",
+      "oris06.R",
+      "oris07.R",
+      "tongue00",
+      "tongue01",
+      "tongue02",
+      "tongue03",
+      "tongue04",
+      "tongue07.L",
+      "tongue07.R",
+      "tongue06.L",
+      "tongue06.R",
+      "tongue05.L",
+      "tongue05.R",
+      "levator02.L",
+      "levator03.L",
+      "levator04.L",
+      "levator05.L",
+      "levator02.R",
+      "levator03.R",
+      "levator04.R",
+      "levator05.R",
+      "special01",
+      "oris04.L",
+      "oris03.L",
+      "oris04.R",
+      "oris03.R",
+      "oris06",
+      "oris05",
+      "special03",
+      "levator06.L",
+      "levator06.R",
+      "special06.L",
+      "special05.L",
+      "eye.L",
+      "orbicularis03.L",
+      "orbicularis04.L",
+      "special06.R",
+      "special05.R",
+      "eye.R",
+      "orbicularis03.R",
+      "orbicularis04.R",
+      "temporalis01.L",
+      "oculi02.L",
+      "oculi01.L",
+      "temporalis01.R",
+      "oculi02.R",
+      "oculi01.R",
+      "temporalis02.L",
+      "risorius02.L",
+      "risorius03.L",
+      "temporalis02.R",
+      "risorius02.R",
+      "risorius03.R"
+    ],
+    "matrixFloatsPerPose": 2624,
+    "poses": [
+      {
+        "name": "walk-0",
+        "row": 0
+      },
+      {
+        "name": "walk-8",
+        "row": 8
+      },
+      {
+        "name": "walk-16",
+        "row": 16
+      },
+      {
+        "name": "walk-24",
+        "row": 24
+      },
+      {
+        "name": "walk-32",
+        "row": 32
+      },
+      {
+        "name": "walk-40",
+        "row": 40
+      },
+      {
+        "name": "walk-48",
+        "row": 48
+      },
+      {
+        "name": "walk-56",
+        "row": 56
+      },
+      {
+        "name": "idle-0",
+        "row": 384
+      },
+      {
+        "name": "idle-8",
+        "row": 392
+      },
+      {
+        "name": "idle-16",
+        "row": 400
+      },
+      {
+        "name": "idle-24",
+        "row": 408
+      },
+      {
+        "name": "idle-32",
+        "row": 416
+      },
+      {
+        "name": "idle-40",
+        "row": 424
+      },
+      {
+        "name": "idle-48",
+        "row": 432
+      },
+      {
+        "name": "idle-56",
+        "row": 440
+      },
+      {
+        "name": "inspect-0",
+        "row": 592
+      },
+      {
+        "name": "inspect-4",
+        "row": 596
+      },
+      {
+        "name": "inspect-8",
+        "row": 600
+      },
+      {
+        "name": "inspect-12",
+        "row": 604
+      },
+      {
+        "name": "inspect-16",
+        "row": 608
+      },
+      {
+        "name": "inspect-20",
+        "row": 612
+      },
+      {
+        "name": "inspect-24",
+        "row": 616
+      },
+      {
+        "name": "inspect-28",
+        "row": 620
+      },
+      {
+        "name": "inspect-32",
+        "row": 624
+      },
+      {
+        "name": "inspect-36",
+        "row": 628
+      },
+      {
+        "name": "inspect-40",
+        "row": 632
+      },
+      {
+        "name": "inspect-44",
+        "row": 636
+      },
+      {
+        "name": "work-0",
+        "row": 784
+      },
+      {
+        "name": "work-4",
+        "row": 788
+      },
+      {
+        "name": "work-8",
+        "row": 792
+      },
+      {
+        "name": "work-12",
+        "row": 796
+      },
+      {
+        "name": "work-16",
+        "row": 800
+      },
+      {
+        "name": "work-20",
+        "row": 804
+      },
+      {
+        "name": "work-24",
+        "row": 808
+      },
+      {
+        "name": "work-28",
+        "row": 812
+      },
+      {
+        "name": "work-32",
+        "row": 816
+      },
+      {
+        "name": "work-36",
+        "row": 820
+      },
+      {
+        "name": "work-40",
+        "row": 824
+      },
+      {
+        "name": "work-44",
+        "row": 828
+      },
+      {
+        "name": "rest-0",
+        "row": 976
+      },
+      {
+        "name": "rest-4",
+        "row": 980
+      },
+      {
+        "name": "rest-8",
+        "row": 984
+      },
+      {
+        "name": "rest-12",
+        "row": 988
+      },
+      {
+        "name": "rest-16",
+        "row": 992
+      },
+      {
+        "name": "rest-20",
+        "row": 996
+      },
+      {
+        "name": "rest-24",
+        "row": 1000
+      },
+      {
+        "name": "rest-28",
+        "row": 1004
+      },
+      {
+        "name": "rest-32",
+        "row": 1008
+      },
+      {
+        "name": "rest-36",
+        "row": 1012
+      },
+      {
+        "name": "rest-40",
+        "row": 1016
+      },
+      {
+        "name": "rest-44",
+        "row": 1020
+      },
+      {
+        "name": "socialize-0",
+        "row": 1168
+      },
+      {
+        "name": "socialize-4",
+        "row": 1172
+      },
+      {
+        "name": "socialize-8",
+        "row": 1176
+      },
+      {
+        "name": "socialize-12",
+        "row": 1180
+      },
+      {
+        "name": "socialize-16",
+        "row": 1184
+      },
+      {
+        "name": "socialize-20",
+        "row": 1188
+      },
+      {
+        "name": "socialize-24",
+        "row": 1192
+      },
+      {
+        "name": "socialize-28",
+        "row": 1196
+      },
+      {
+        "name": "socialize-32",
+        "row": 1200
+      },
+      {
+        "name": "socialize-36",
+        "row": 1204
+      },
+      {
+        "name": "socialize-40",
+        "row": 1208
+      },
+      {
+        "name": "socialize-44",
+        "row": 1212
+      },
+      {
+        "name": "half-inspect-0",
+        "row": 496
+      },
+      {
+        "name": "half-inspect-12",
+        "row": 508
+      },
+      {
+        "name": "half-inspect-24",
+        "row": 520
+      },
+      {
+        "name": "half-inspect-36",
+        "row": 532
+      },
+      {
+        "name": "half-work-0",
+        "row": 688
+      },
+      {
+        "name": "half-work-12",
+        "row": 700
+      },
+      {
+        "name": "half-work-24",
+        "row": 712
+      },
+      {
+        "name": "half-work-36",
+        "row": 724
+      },
+      {
+        "name": "half-rest-0",
+        "row": 880
+      },
+      {
+        "name": "half-rest-12",
+        "row": 892
+      },
+      {
+        "name": "half-rest-24",
+        "row": 904
+      },
+      {
+        "name": "half-rest-36",
+        "row": 916
+      },
+      {
+        "name": "half-socialize-0",
+        "row": 1072
+      },
+      {
+        "name": "half-socialize-12",
+        "row": 1084
+      },
+      {
+        "name": "half-socialize-24",
+        "row": 1096
+      },
+      {
+        "name": "half-socialize-36",
+        "row": 1108
+      },
+      {
+        "name": "live-StoneWorker-0",
+        "row": null
+      },
+      {
+        "name": "live-StoneWorker-40",
+        "row": null
+      },
+      {
+        "name": "live-StoneWorker-65",
+        "row": null
+      },
+      {
+        "name": "live-StoneWorker-100",
+        "row": null
+      },
+      {
+        "name": "live-StoneWorker-120",
+        "row": null
+      }
+    ],
+    "file": "male-approved-poses.f32",
+    "sha256": "6086b8b8e1e9d07a394b113b241cb61e999a56af00e8c1dbb498c45662c19237"
+  }
+]

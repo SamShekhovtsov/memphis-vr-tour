@@ -26,11 +26,11 @@
         }
       ],
       "beforeTriangles": 28512,
-      "afterTriangles": 8039,
-      "sourceSha256": "985def4de429f3895f5f3b22a7ed6323d15412bb35159ea27ae3ca2e0a615509",
-      "sha256": "830821a5ec79501a98a56c389780b44533d7f01cc23663bd2fb05e0f7496cf28",
+      "afterTriangles": 8243,
+      "sourceSha256": "0e91898134fb7c9b14d261558306259132ec143a099d14cc13df0f1844ed5c08",
+      "sha256": "9df84d73196ff8f5f25f8ff206a54724b91fdc71fd2e165436ea0d97366fe140",
       "file": "apps/web-tour/public/assets/authored/people/crowd/hero_female_lod1.glb",
-      "blend": "content/source-assets/characters/crowd-female-lod1.blend"
+      "blend": "content/source-assets/garment-finish/female-lod1.blend"
     },
     {
       "sex": "female",
@@ -57,11 +57,11 @@
         }
       ],
       "beforeTriangles": 28512,
-      "afterTriangles": 1783,
-      "sourceSha256": "985def4de429f3895f5f3b22a7ed6323d15412bb35159ea27ae3ca2e0a615509",
-      "sha256": "0a0f67297c294578146125df39db2a0550ed7cb536e960617cd542cbc9147f1c",
+      "afterTriangles": 1918,
+      "sourceSha256": "0e91898134fb7c9b14d261558306259132ec143a099d14cc13df0f1844ed5c08",
+      "sha256": "3c63897074b2172af4056cafa9dfd199ad3dc6d56cf12bb8f5baadb3ea898af3",
       "file": "apps/web-tour/public/assets/authored/people/crowd/hero_female_lod2.glb",
-      "blend": "content/source-assets/characters/crowd-female-lod2.blend"
+      "blend": "content/source-assets/garment-finish/female-lod2.blend"
     },
     {
       "sex": "male",
@@ -82,11 +82,11 @@
         }
       ],
       "beforeTriangles": 29544,
-      "afterTriangles": 8328,
-      "sourceSha256": "79ce30aa896aa6a1500c829a213b85d4c7ed109f15e220b62cbd08bff9f41fdc",
-      "sha256": "7b47738e11ba0efa6c965816d251bc2cd81d7ebdad40c9e04fc82528c7fd44f5",
+      "afterTriangles": 8735,
+      "sourceSha256": "f0c0b1f5ba3b47b45bfd34cd1d1274019f54edd978afd07db2776adb793ad0ad",
+      "sha256": "bc0f817dab610a7db9dbb6a58c41ea5270b84c5af5ef74a640ac67ea948959d8",
       "file": "apps/web-tour/public/assets/authored/people/crowd/hero_male_lod1.glb",
-      "blend": "content/source-assets/characters/crowd-male-lod1.blend"
+      "blend": "content/source-assets/garment-finish/male-lod1.blend"
     },
     {
       "sex": "male",
@@ -107,11 +107,11 @@
         }
       ],
       "beforeTriangles": 29544,
-      "afterTriangles": 1846,
-      "sourceSha256": "79ce30aa896aa6a1500c829a213b85d4c7ed109f15e220b62cbd08bff9f41fdc",
-      "sha256": "1959e3eba630526923c0121149da2a21282204596164ecd4b6f0a1b45f838e55",
+      "afterTriangles": 2204,
+      "sourceSha256": "f0c0b1f5ba3b47b45bfd34cd1d1274019f54edd978afd07db2776adb793ad0ad",
+      "sha256": "359133b58601ac108e700bd5dd362ad030307ea15a132bc0446346b9159a3881",
       "file": "apps/web-tour/public/assets/authored/people/crowd/hero_male_lod2.glb",
-      "blend": "content/source-assets/characters/crowd-male-lod2.blend"
+      "blend": "content/source-assets/garment-finish/male-lod2.blend"
     }
   ]
 }
