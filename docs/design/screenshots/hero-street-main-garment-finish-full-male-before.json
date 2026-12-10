@@ -1,0 +1,1647 @@
+{
+  "url": "http://127.0.0.1:5573/?shot=hero-street-main&chrome=0&qa=1&quality=balanced&crowd=small",
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "browserSession": 22640,
+  "pacing": "default",
+  "renderer": "Chrome default GPU selection; inspect gpu field",
+  "ready": true,
+  "collisionAudit": null,
+  "review": null,
+  "groundSection": {
+    "id": "hero-ground-section-v1",
+    "bounds": {
+      "minX": -10.7,
+      "maxX": -1.55,
+      "minZ": -22,
+      "maxZ": -4
+    },
+    "geometryChanged": false,
+    "maps": [
+      "ground-albedo.webp",
+      "ground-normal.webp",
+      "ground-orm.webp"
+    ]
+  },
+  "layoutRoots": [
+    {
+      "name": "glbHeroStreetCorridorNear",
+      "position": [
+        -16.5,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "glbHeroStreetCorridorMid",
+      "position": [
+        -16.5,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "glbHeroStreetCorridorFar",
+      "position": [
+        -16.5,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "glbAnimatedStreetActors",
+      "position": [
+        -16.5,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "glbNileBoatLandingMain",
+      "position": [
+        -47.4,
+        0.16,
+        -51.6
+      ],
+      "rotation": [
+        0,
+        0.06,
+        0
+      ],
+      "scale": [
+        1.12,
+        1.12,
+        1.12
+      ]
+    },
+    {
+      "name": "glbNileBoatMooredNorth",
+      "position": [
+        -51.8,
+        0.13,
+        -24
+      ],
+      "rotation": [
+        0,
+        -0.18,
+        0
+      ],
+      "scale": [
+        0.82,
+        0.82,
+        0.82
+      ]
+    },
+    {
+      "name": "glbNileBoatMooredSouth",
+      "position": [
+        -49.6,
+        0.12,
+        23.5
+      ],
+      "rotation": [
+        0,
+        0.14,
+        0
+      ],
+      "scale": [
+        0.9,
+        0.9,
+        0.9
+      ]
+    },
+    {
+      "name": "glbReedBank-0",
+      "position": [
+        -36.1,
+        0,
+        -63
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.82,
+        0.82,
+        0.82
+      ]
+    },
+    {
+      "name": "glbReedBank-1",
+      "position": [
+        -35.6,
+        0,
+        -43
+      ],
+      "rotation": [
+        0,
+        0.38,
+        0
+      ],
+      "scale": [
+        0.8999999999999999,
+        0.8999999999999999,
+        0.8999999999999999
+      ]
+    },
+    {
+      "name": "glbReedBank-2",
+      "position": [
+        -36.1,
+        0,
+        -23
+      ],
+      "rotation": [
+        0,
+        0.76,
+        0
+      ],
+      "scale": [
+        0.98,
+        0.98,
+        0.98
+      ]
+    },
+    {
+      "name": "glbReedBank-3",
+      "position": [
+        -35.6,
+        0,
+        -3
+      ],
+      "rotation": [
+        0,
+        1.1400000000000001,
+        0
+      ],
+      "scale": [
+        0.82,
+        0.82,
+        0.82
+      ]
+    },
+    {
+      "name": "glbReedBank-4",
+      "position": [
+        -36.1,
+        0,
+        17
+      ],
+      "rotation": [
+        0,
+        1.52,
+        0
+      ],
+      "scale": [
+        0.8999999999999999,
+        0.8999999999999999,
+        0.8999999999999999
+      ]
+    },
+    {
+      "name": "glbReedBank-5",
+      "position": [
+        -35.6,
+        0,
+        37
+      ],
+      "rotation": [
+        0,
+        1.9,
+        0
+      ],
+      "scale": [
+        0.98,
+        0.98,
+        0.98
+      ]
+    },
+    {
+      "name": "glbReedBank-6",
+      "position": [
+        -36.1,
+        0,
+        57
+      ],
+      "rotation": [
+        0,
+        2.2800000000000002,
+        0
+      ],
+      "scale": [
+        0.82,
+        0.82,
+        0.82
+      ]
+    }
+  ],
+  "heroLoaded": true,
+  "meshes": 758,
+  "activeMeshes": 302,
+  "activeIndices": 2588050,
+  "vertices": 644623,
+  "drawCalls": 365,
+  "meanFrameMs": 26.013333320617676,
+  "gpu": {
+    "vendor": "Google Inc. (Intel)",
+    "renderer": "ANGLE (Intel, Intel(R) HD Graphics 4600 (0x00000416) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+  },
+  "frameIntervalsMs": {
+    "samples": 19,
+    "p50": 35.799999952316284,
+    "p95": 52,
+    "max": 52
+  },
+  "benchmarkProgress": null,
+  "streetLods": [
+    {
+      "assetId": "hero-street-corridor-near",
+      "level": 0,
+      "loaded": [
+        0
+      ],
+      "triangles": 64834,
+      "failed": []
+    },
+    {
+      "assetId": "hero-street-corridor-mid",
+      "level": 0,
+      "loaded": [
+        0
+      ],
+      "triangles": 93122,
+      "failed": []
+    },
+    {
+      "assetId": "hero-street-corridor-far",
+      "level": 0,
+      "loaded": [
+        0
+      ],
+      "triangles": 35462,
+      "failed": []
+    }
+  ],
+  "rendering": {
+    "tier": "balanced",
+    "antialiasing": "crisp FXAA",
+    "toneMapping": "ACES",
+    "exposure": 1.2,
+    "contrast": 1,
+    "shadowMapSize": 2048,
+    "shadowFilter": "PCF",
+    "daylightProfile": "hero-street-daylight-v1",
+    "indirectLightGain": 2.3,
+    "finishLighting": {
+      "profile": "hero-street-finish-lighting-v1",
+      "irradianceRange": 1,
+      "samples": 48,
+      "resolution": 2048,
+      "directSunBaked": false,
+      "albedoBaked": false,
+      "movingActorsBaked": false,
+      "noiseFilter": "3x3 median and 0.12/0.76/0.12 subtexel kernel on linear irradiance only",
+      "audit": {
+        "near": {
+          "unclippedLinearMaximum": 0.5055744647979736,
+          "rawChannelsOverOne": 0,
+          "oldSaturatedChannels": 0,
+          "noiseResidualMedian": 0.0017997387330979109,
+          "noiseResidualP95": 0.026072584092617035,
+          "contactMinimumGain": 0.86,
+          "contactMeanGain": 0.8979378420511881,
+          "newClippedChannels": 0,
+          "rangeScale": 1
+        },
+        "mid": {
+          "unclippedLinearMaximum": 0.5103425979614258,
+          "rawChannelsOverOne": 0,
+          "oldSaturatedChannels": 0,
+          "noiseResidualMedian": 0.002733945846557617,
+          "noiseResidualP95": 0.026929274201393127,
+          "contactMinimumGain": 0.86,
+          "contactMeanGain": 0.908223985746795,
+          "newClippedChannels": 0,
+          "rangeScale": 1
+        },
+        "far": {
+          "unclippedLinearMaximum": 0.5049583911895752,
+          "rawChannelsOverOne": 0,
+          "oldSaturatedChannels": 0,
+          "noiseResidualMedian": 0.0021769553422927856,
+          "noiseResidualP95": 0.021854575723409653,
+          "contactMinimumGain": 0.86,
+          "contactMeanGain": 0.9195161339067945,
+          "newClippedChannels": 0,
+          "rangeScale": 1
+        }
+      }
+    },
+    "textureTrial": {
+      "requested": false,
+      "nativeCompression": true,
+      "maps": []
+    },
+    "imageQuality": {
+      "mode": "restored",
+      "requestedSamples": 1,
+      "effectiveSamples": 1,
+      "sharpen": 0.12,
+      "resolve": "FXAA with luma-clamped detail in one pass",
+      "extraSharpenPass": false,
+      "groundColourAnisotropy": 8,
+      "subpixelSmoothing": 0.5,
+      "flatRegionsBypassDetail": true,
+      "selectiveAuthoredFiltering": true,
+      "shaderActive": true,
+      "surfaceAnisotropy": 4,
+      "normalAnisotropy": 2,
+      "atlasAnisotropy": 2,
+      "mipFiltering": "trilinear",
+      "clipPlanes": [
+        0.1,
+        512
+      ],
+      "supersampling": false
+    },
+    "population": {
+      "people": 9,
+      "goals": 0,
+      "pauses": 0,
+      "blocked": 0,
+      "minimumFacingDot": 1,
+      "maxTurnPerSecond": 0,
+      "poseRates": "9 live rigs; GPU residents, spatial neighbors and 4 path requests/frame",
+      "states": [
+        {
+          "name": "glbAnimatedStreetActors-actorHeroCarrier",
+          "role": "Carrier",
+          "zone": "street",
+          "position": [
+            -5.96746826171875,
+            0.06593511253595352,
+            20.262916564941406
+          ],
+          "speed": 0,
+          "waiting": true,
+          "remainingWaypoints": 0,
+          "travel": 0
+        },
+        {
+          "name": "glbAnimatedStreetActors-actorHeroStoneWorker",
+          "role": "StoneWorker",
+          "zone": "street",
+          "position": [
+            -9,
+            0.09700000286102295,
+            7.5
+          ],
+          "speed": 0,
+          "waiting": false,
+          "remainingWaypoints": 0,
+          "travel": 0
+        },
+        {
+          "name": "glbAnimatedStreetActors-actorHeroStreetWalker",
+          "role": "StreetWalker",
+          "zone": "street",
+          "position": [
+            -3.16208553314209,
+            0.06245456635951996,
+            5.030416965484619
+          ],
+          "speed": 0,
+          "waiting": true,
+          "remainingWaypoints": 0,
+          "travel": 0
+        },
+        {
+          "name": "districtResident0",
+          "role": "Resident0",
+          "zone": "temple",
+          "position": [
+            6,
+            0.07500000298023224,
+            64.5
+          ],
+          "speed": 0,
+          "waiting": true,
+          "remainingWaypoints": 0,
+          "travel": 0
+        },
+        {
+          "name": "districtResident1",
+          "role": "Resident1",
+          "zone": "temple",
+          "position": [
+            -4.5,
+            0.07500000298023224,
+            64.5
+          ],
+          "speed": 0,
+          "waiting": true,
+          "remainingWaypoints": 0,
+          "travel": 0
+        },
+        {
+          "name": "districtResident2",
+          "role": "Resident2",
+          "zone": "temple",
+          "position": [
+            3,
+            0.08500000089406967,
+            90
+          ],
+          "speed": 0,
+          "waiting": true,
+          "remainingWaypoints": 0,
+          "travel": 0
+        },
+        {
+          "name": "districtResident3",
+          "role": "Resident3",
+          "zone": "temple",
+          "position": [
+            4.5,
+            0.08500000089406967,
+            84
+          ],
+          "speed": 0,
+          "waiting": true,
+          "remainingWaypoints": 0,
+          "travel": 0
+        },
+        {
+          "name": "districtResident4",
+          "role": "Resident4",
+          "zone": "street",
+          "position": [
+            -9,
+            0.09700000286102295,
+            -6
+          ],
+          "speed": 0,
+          "waiting": true,
+          "remainingWaypoints": 0,
+          "travel": 0
+        },
+        {
+          "name": "districtResident5",
+          "role": "Resident5",
+          "zone": "route",
+          "position": [
+            -22.5,
+            0.04500000178813934,
+            -48
+          ],
+          "speed": 0,
+          "waiting": true,
+          "remainingWaypoints": 0,
+          "travel": 0
+        }
+      ]
+    },
+    "navigation": {
+      "houses": 14,
+      "nodes": 4972,
+      "obstacles": 38,
+      "spawns": [
+        [
+          -31,
+          -49
+        ],
+        [
+          -25,
+          -26
+        ],
+        [
+          15,
+          -15
+        ],
+        [
+          -18,
+          23
+        ],
+        [
+          7,
+          55
+        ],
+        [
+          -8,
+          82
+        ]
+      ]
+    },
+    "observer": {
+      "flyKey": "Hold F with movement; release to land",
+      "state": {
+        "position": [
+          -6.08,
+          1.52,
+          -16.4
+        ],
+        "ground": 0.052,
+        "flightHeld": false
+      }
+    }
+  },
+  "peopleMaterials": {
+    "id": "character-surfaces-v2",
+    "geometryChanged": false,
+    "textureCount": 6,
+    "bindings": [
+      {
+        "family": "skin",
+        "alphaTest": false,
+        "normalStrength": 0.22,
+        "sheen": 0,
+        "anisotropy": 0,
+        "albedoSrgb": true,
+        "normalLinear": true
+      },
+      {
+        "family": "hair",
+        "alphaTest": false,
+        "normalStrength": 0.4,
+        "sheen": 0,
+        "anisotropy": 0,
+        "albedoSrgb": true,
+        "normalLinear": true
+      },
+      {
+        "family": "linen",
+        "alphaTest": false,
+        "normalStrength": 0.22,
+        "sheen": 0,
+        "anisotropy": 0,
+        "albedoSrgb": true,
+        "normalLinear": true
+      },
+      {
+        "family": "skin",
+        "alphaTest": false,
+        "normalStrength": 0.22,
+        "sheen": 0,
+        "anisotropy": 0,
+        "albedoSrgb": true,
+        "normalLinear": true
+      },
+      {
+        "family": "hair",
+        "alphaTest": false,
+        "normalStrength": 0.4,
+        "sheen": 0,
+        "anisotropy": 0,
+        "albedoSrgb": true,
+        "normalLinear": true
+      },
+      {
+        "family": "linen",
+        "alphaTest": false,
+        "normalStrength": 0.22,
+        "sheen": 0,
+        "anisotropy": 0,
+        "albedoSrgb": true,
+        "normalLinear": true
+      }
+    ]
+  },
+  "contactPolish": {
+    "distanceMeters": 0.4,
+    "resolution": 1024,
+    "maxIndirectAttenuation": 0.14,
+    "affects": "existing linear sky/bounce only",
+    "geometryAndUvsChanged": false,
+    "movingActorsBaked": false
+  },
+  "contactShadows": {
+    "mode": "human-contact",
+    "extraPasses": 0,
+    "staticNormalBias": 0.035,
+    "humanNormalBias": 0.012,
+    "humanDepthBias": 0.00025
+  },
+  "workerInteraction": null,
+  "heroPeople": 9,
+  "heroPeopleSource": "CC0 MakeHuman-derived anatomy; project-authored linen",
+  "heroInteractions": [
+    {
+      "root": "glbAnimatedStreetActors-actorHeroCarrier",
+      "toolAttached": false,
+      "workBlockRetained": false
+    },
+    {
+      "root": "glbAnimatedStreetActors-actorHeroStoneWorker",
+      "toolAttached": true,
+      "workBlockRetained": true
+    },
+    {
+      "root": "glbAnimatedStreetActors-actorHeroStreetWalker",
+      "toolAttached": false,
+      "workBlockRetained": false
+    },
+    {
+      "root": "districtResident0",
+      "toolAttached": false,
+      "workBlockRetained": false
+    },
+    {
+      "root": "districtResident1",
+      "toolAttached": false,
+      "workBlockRetained": false
+    },
+    {
+      "root": "districtResident2",
+      "toolAttached": false,
+      "workBlockRetained": false
+    },
+    {
+      "root": "districtResident3",
+      "toolAttached": false,
+      "workBlockRetained": false
+    },
+    {
+      "root": "districtResident4",
+      "toolAttached": false,
+      "workBlockRetained": false
+    },
+    {
+      "root": "districtResident5",
+      "toolAttached": false,
+      "workBlockRetained": false
+    }
+  ],
+  "estimatedTextureMiB": 384.3715006510417,
+  "textures": 103,
+  "textureErrors": [],
+  "renderWidth": 1280,
+  "renderHeight": 720,
+  "camera": [
+    -6.08,
+    1.52,
+    -16.4
+  ],
+  "animationSeconds": 2,
+  "groundContacts": [
+    {
+      "name": "heroPerson-Carrier-foot.L",
+      "planted": true,
+      "placement": 1,
+      "error": 0.000002046510560404586,
+      "position": [
+        -6.139620304107666,
+        0.13117925822734833,
+        20.292266845703125
+      ],
+      "animationPosition": [
+        -6.139620304107666,
+        0.10263759642839432,
+        20.292264938354492
+      ],
+      "target": [
+        -6.139620304107666,
+        0.13118,
+        20.292264938354492
+      ],
+      "ankleRoll": 0,
+      "soleNormal": [
+        -3.693705439056317e-9,
+        0.9999999999999998,
+        -1.7897030295317694e-8
+      ],
+      "groundNormal": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "heroPerson-Carrier-foot.R",
+      "planted": true,
+      "placement": 1,
+      "error": 0.000002046510560404586,
+      "position": [
+        -5.795316219329834,
+        0.13117925822734833,
+        20.292266845703125
+      ],
+      "animationPosition": [
+        -5.795316219329834,
+        0.10263759642839432,
+        20.292264938354492
+      ],
+      "target": [
+        -5.795316219329834,
+        0.13118,
+        20.292264938354492
+      ],
+      "ankleRoll": 0,
+      "soleNormal": [
+        8.424767630140858e-10,
+        0.9999999999999989,
+        -4.3243070367404685e-8
+      ],
+      "groundNormal": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "heroPerson-StoneWorker-foot.L",
+      "planted": true,
+      "placement": 1,
+      "error": 0.00000772057904393729,
+      "position": [
+        -9.240646362304688,
+        0.12303662300109863,
+        7.520237445831299
+      ],
+      "animationPosition": [
+        -9.240644454956055,
+        -0.01696382649242878,
+        7.520230770111084
+      ],
+      "target": [
+        -9.240644454956055,
+        0.12303999999999998,
+        7.520230770111084
+      ],
+      "ankleRoll": 0,
+      "soleNormal": [
+        -3.8223953596304465e-8,
+        0.9999999999999992,
+        1.1734128634968429e-8
+      ],
+      "groundNormal": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "heroPerson-StoneWorker-foot.R",
+      "planted": true,
+      "placement": 1,
+      "error": 0.000007967618664773508,
+      "position": [
+        -8.909438133239746,
+        0.12303636223077774,
+        7.723873615264893
+      ],
+      "animationPosition": [
+        -8.909433364868164,
+        -0.016963928937911987,
+        7.723868370056152
+      ],
+      "target": [
+        -8.909433364868164,
+        0.12303999999999998,
+        7.723868370056152
+      ],
+      "ankleRoll": 0,
+      "soleNormal": [
+        3.397077945694109e-8,
+        0.9999999999999994,
+        4.4567140519041975e-9
+      ],
+      "groundNormal": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "heroPerson-StreetWalker-foot.L",
+      "planted": true,
+      "placement": 1,
+      "error": 0.0000039443757273969396,
+      "position": [
+        -3.3486316204071045,
+        0.1230379119515419,
+        5.0436930656433105
+      ],
+      "animationPosition": [
+        -3.3486313819885254,
+        0.09674486517906189,
+        5.043689727783203
+      ],
+      "target": [
+        -3.3486313819885254,
+        0.12303999999999998,
+        5.043689727783203
+      ],
+      "ankleRoll": 0,
+      "soleNormal": [
+        -8.596743656268253e-9,
+        0.9999999999999999,
+        -4.903711301137216e-9
+      ],
+      "groundNormal": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "heroPerson-StreetWalker-foot.R",
+      "planted": true,
+      "placement": 1,
+      "error": 0.000004381972843939458,
+      "position": [
+        -2.959826707839966,
+        0.1230378970503807,
+        5.043693542480469
+      ],
+      "animationPosition": [
+        -2.959827184677124,
+        0.0967448353767395,
+        5.043689727783203
+      ],
+      "target": [
+        -2.959827184677124,
+        0.12303999999999998,
+        5.043689727783203
+      ],
+      "ankleRoll": 0,
+      "soleNormal": [
+        1.1062531644750596e-8,
+        1,
+        3.3773847766922325e-9
+      ],
+      "groundNormal": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "heroPerson-Resident0-foot.L",
+      "planted": true,
+      "placement": 1,
+      "error": 0.000006356778227483528,
+      "position": [
+        5.868875980377197,
+        0.10104025900363922,
+        64.52288055419922
+      ],
+      "animationPosition": [
+        5.846765518188477,
+        0.10406025499105453,
+        64.52632141113281
+      ],
+      "target": [
+        5.868875681163978,
+        0.10103999932944774,
+        64.52287420977882
+      ],
+      "ankleRoll": 0,
+      "soleNormal": [
+        9.253375559815489e-9,
+        0.9999999999999986,
+        -5.424953151361881e-8
+      ],
+      "groundNormal": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "heroPerson-Resident0-foot.R",
+      "planted": true,
+      "placement": 1,
+      "error": 0.000006356778227483528,
+      "position": [
+        6.1335625648498535,
+        0.10104025900363922,
+        64.52288055419922
+      ],
+      "animationPosition": [
+        6.155673027038574,
+        0.10406025499105453,
+        64.52632141113281
+      ],
+      "target": [
+        6.133562864063073,
+        0.10103999932944774,
+        64.52287420977882
+      ],
+      "ankleRoll": 0,
+      "soleNormal": [
+        -9.253375559815489e-9,
+        0.9999999999999986,
+        -5.424953151361881e-8
+      ],
+      "groundNormal": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "heroPerson-Resident1-foot.L",
+      "planted": true,
+      "placement": 1,
+      "error": 0.005450560567375205,
+      "position": [
+        -4.6131086349487305,
+        0.10649055987596512,
+        64.49296569824219
+      ],
+      "animationPosition": [
+        -4.70094108581543,
+        0.11248919367790222,
+        64.51326751708984
+      ],
+      "target": [
+        -4.613108158111572,
+        0.10103999932944774,
+        64.49296569824219
+      ],
+      "ankleRoll": 0,
+      "soleNormal": [
+        1.3106151686873173e-9,
+        0.9999999999999983,
+        5.8298828281869857e-8
+      ],
+      "groundNormal": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "heroPerson-Resident1-foot.R",
+      "planted": true,
+      "placement": 1,
+      "error": 0.00545065740406514,
+      "position": [
+        -4.399969577789307,
+        0.10649065673351288,
+        64.49296569824219
+      ],
+      "animationPosition": [
+        -4.312137126922607,
+        0.11248916387557983,
+        64.51326751708984
+      ],
+      "target": [
+        -4.399969577789307,
+        0.10103999932944774,
+        64.49296569824219
+      ],
+      "ankleRoll": 0,
+      "soleNormal": [
+        -5.079300534365181e-10,
+        1,
+        2.2744325704639785e-9
+      ],
+      "groundNormal": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "heroPerson-Resident2-foot.L",
+      "planted": true,
+      "placement": 1,
+      "error": 0.0003750891465701942,
+      "position": [
+        2.9028334617614746,
+        0.1114150881767273,
+        90.01609802246094
+      ],
+      "animationPosition": [
+        2.837261199951172,
+        0.11617233604192734,
+        90.02632141113281
+      ],
+      "target": [
+        2.9028332233428955,
+        0.11103999910593032,
+        90.01609802246094
+      ],
+      "ankleRoll": 0,
+      "soleNormal": [
+        9.747255902370974e-9,
+        0.9999999999999996,
+        -2.934127952269603e-8
+      ],
+      "groundNormal": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "heroPerson-Resident2-foot.R",
+      "planted": true,
+      "placement": 1,
+      "error": 0.0003750891465701942,
+      "position": [
+        3.080596446990967,
+        0.1114150881767273,
+        90.01609802246094
+      ],
+      "animationPosition": [
+        3.1461687088012695,
+        0.11617233604192734,
+        90.02632141113281
+      ],
+      "target": [
+        3.080596685409546,
+        0.11103999910593032,
+        90.01609802246094
+      ],
+      "ankleRoll": 0,
+      "soleNormal": [
+        -9.747255902370974e-9,
+        0.9999999999999996,
+        -2.934127952269603e-8
+      ],
+      "groundNormal": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "heroPerson-Resident3-foot.L",
+      "planted": true,
+      "placement": 1,
+      "error": 0.004534010635654685,
+      "position": [
+        4.391016006469727,
+        0.11557400971651077,
+        83.99296569824219
+      ],
+      "animationPosition": [
+        4.303183555603027,
+        0.12157264351844788,
+        84.01326751708984
+      ],
+      "target": [
+        4.391016483306885,
+        0.11103999910593032,
+        83.99296569824219
+      ],
+      "ankleRoll": 0,
+      "soleNormal": [
+        1.3106151686873173e-9,
+        0.9999999999999983,
+        5.8298828281869857e-8
+      ],
+      "groundNormal": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "heroPerson-Resident3-foot.R",
+      "planted": true,
+      "placement": 1,
+      "error": 0.004534107468128212,
+      "position": [
+        4.60415506362915,
+        0.11557410657405853,
+        83.99296569824219
+      ],
+      "animationPosition": [
+        4.69198751449585,
+        0.12157261371612549,
+        84.01326751708984
+      ],
+      "target": [
+        4.60415506362915,
+        0.11103999910593032,
+        83.99296569824219
+      ],
+      "ankleRoll": 0,
+      "soleNormal": [
+        -5.079300534365181e-10,
+        1,
+        2.2744325704639785e-9
+      ],
+      "groundNormal": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "heroPerson-Resident4-foot.L",
+      "planted": true,
+      "placement": 1,
+      "error": 5.721400729419782e-7,
+      "position": [
+        -9.138243675231934,
+        0.1230400800704956,
+        -5.975312232971191
+      ],
+      "animationPosition": [
+        -9.14877700805664,
+        0.12506979703903198,
+        -5.973669528961182
+      ],
+      "target": [
+        -9.138243266593145,
+        0.12303999999999998,
+        -5.975312625332402
+      ],
+      "ankleRoll": 0,
+      "soleNormal": [
+        6.218750109824018e-10,
+        0.9999999999999996,
+        2.3588260154803516e-8
+      ],
+      "groundNormal": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "heroPerson-Resident4-foot.R",
+      "planted": true,
+      "placement": 1,
+      "error": 5.721400729419782e-7,
+      "position": [
+        -8.850403785705566,
+        0.1230400800704956,
+        -5.975312232971191
+      ],
+      "animationPosition": [
+        -8.83987045288086,
+        0.12506979703903198,
+        -5.973669528961182
+      ],
+      "target": [
+        -8.850404194344355,
+        0.12303999999999998,
+        -5.975312625332402
+      ],
+      "ankleRoll": 0,
+      "soleNormal": [
+        -6.218750109824018e-10,
+        0.9999999999999996,
+        2.3588260154803516e-8
+      ],
+      "groundNormal": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "heroPerson-Resident5-foot.L",
+      "planted": true,
+      "placement": 1,
+      "error": 0.0020976707553863605,
+      "position": [
+        -22.598020553588867,
+        0.07313767075538635,
+        -48.00703811645508
+      ],
+      "animationPosition": [
+        -22.685853958129883,
+        0.07913658022880554,
+        -47.98672866821289
+      ],
+      "target": [
+        -22.598020553588867,
+        0.07103999999999999,
+        -48.00703811645508
+      ],
+      "ankleRoll": 0,
+      "soleNormal": [
+        -2.491128785837422e-9,
+        0.9999999999999999,
+        8.604225142523775e-9
+      ],
+      "groundNormal": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "heroPerson-Resident5-foot.R",
+      "planted": true,
+      "placement": 1,
+      "error": 0.002097737810611733,
+      "position": [
+        -22.3848819732666,
+        0.07313773781061172,
+        -48.00703811645508
+      ],
+      "animationPosition": [
+        -22.297048568725586,
+        0.07913655042648315,
+        -47.98672866821289
+      ],
+      "target": [
+        -22.3848819732666,
+        0.07103999999999999,
+        -48.00703811645508
+      ],
+      "ankleRoll": 0,
+      "soleNormal": [
+        -3.2400839958813525e-10,
+        0.9999999999999997,
+        -2.4671255832344428e-8
+      ],
+      "groundNormal": [
+        0,
+        1,
+        0
+      ]
+    }
+  ],
+  "groundContactAudit": null,
+  "actorJoints": [
+    {
+      "name": "glbAnimatedStreetActors-actorHeroCarrier-leftArm-elbow",
+      "rotation": [
+        -0.5631375787432431,
+        0,
+        0,
+        0.8263631226139241
+      ]
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroCarrier-leftLeg-knee",
+      "rotation": [
+        0.22811205743082114,
+        0,
+        0,
+        0.9736348753231915
+      ]
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroCarrier-rightArm-elbow",
+      "rotation": [
+        -0.5109472157870757,
+        0,
+        0,
+        0.859611999851944
+      ]
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroCarrier-rightLeg-knee",
+      "rotation": [
+        0.04361939057707787,
+        0,
+        0,
+        0.9990482330322266
+      ]
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroStoneWorker-leftArm-elbow",
+      "rotation": [
+        -0.2164396345615387,
+        0,
+        0,
+        0.9762960076332092
+      ]
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroStoneWorker-leftLeg-knee",
+      "rotation": [
+        0.061048563569784164,
+        0,
+        0,
+        0.9981347918510437
+      ]
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroStoneWorker-rightArm-elbow",
+      "rotation": [
+        -0.2979760238936215,
+        0,
+        0,
+        0.9545733589389636
+      ]
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroStoneWorker-rightLeg-knee",
+      "rotation": [
+        0.061048563569784164,
+        0,
+        0,
+        0.9981347918510437
+      ]
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroStreetWalker-leftArm-elbow",
+      "rotation": [
+        -0.15115721765380719,
+        0,
+        0,
+        0.9885097527103128
+      ]
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroStreetWalker-leftLeg-knee",
+      "rotation": [
+        0.04361939057707787,
+        0,
+        0,
+        0.9990482330322266
+      ]
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroStreetWalker-rightArm-elbow",
+      "rotation": [
+        -0.1960489174233403,
+        0,
+        0,
+        0.9805941196564381
+      ]
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroStreetWalker-rightLeg-knee",
+      "rotation": [
+        0.11660936040205228,
+        0,
+        0,
+        0.9931778709508231
+      ]
+    }
+  ],
+  "actorAnimationGroups": [
+    {
+      "name": "glbAnimatedStreetActors-actorHeroCarrierAction",
+      "frame": 0,
+      "speedRatio": 1,
+      "targets": 2
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroCarrier-headJarRootAction",
+      "frame": 0,
+      "speedRatio": 1,
+      "targets": 1
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroCarrier-leftArm-pivotAction",
+      "frame": 0,
+      "speedRatio": 1,
+      "targets": 1
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroCarrier-leftArm-rigAction",
+      "frame": 0,
+      "speedRatio": 1,
+      "targets": 6
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroCarrier-leftLeg-pivotAction",
+      "frame": 0,
+      "speedRatio": 1,
+      "targets": 1
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroCarrier-leftLeg-rigAction",
+      "frame": 0,
+      "speedRatio": 1,
+      "targets": 6
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroCarrier-leftFootAction",
+      "frame": 0,
+      "speedRatio": 1,
+      "targets": 1
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroCarrier-rightArm-pivotAction",
+      "frame": 0,
+      "speedRatio": 1,
+      "targets": 1
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroCarrier-rightArm-rigAction",
+      "frame": 0,
+      "speedRatio": 1,
+      "targets": 6
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroCarrier-rightLeg-pivotAction",
+      "frame": 0,
+      "speedRatio": 1,
+      "targets": 1
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroCarrier-rightLeg-rigAction",
+      "frame": 0,
+      "speedRatio": 1,
+      "targets": 6
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroCarrier-rightFootAction",
+      "frame": 0,
+      "speedRatio": 1,
+      "targets": 1
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroStoneWorkerAction",
+      "frame": 0,
+      "speedRatio": 1,
+      "targets": 1
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroStoneWorker-leftArm-pivotAction",
+      "frame": 0,
+      "speedRatio": 1,
+      "targets": 1
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroStoneWorker-leftArm-rigAction",
+      "frame": 0,
+      "speedRatio": 1,
+      "targets": 6
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroStoneWorker-leftLeg-pivotAction",
+      "frame": 0,
+      "speedRatio": 1,
+      "targets": 1
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroStoneWorker-leftLeg-rigAction",
+      "frame": 0,
+      "speedRatio": 1,
+      "targets": 6
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroStoneWorker-leftFootAction",
+      "frame": 0,
+      "speedRatio": 1,
+      "targets": 1
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroStoneWorker-rightArm-pivotAction",
+      "frame": 0,
+      "speedRatio": 1,
+      "targets": 1
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroStoneWorker-rightArm-rigAction",
+      "frame": 0,
+      "speedRatio": 1,
+      "targets": 6
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroStoneWorker-rightLeg-pivotAction",
+      "frame": 0,
+      "speedRatio": 1,
+      "targets": 1
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroStoneWorker-rightLeg-rigAction",
+      "frame": 0,
+      "speedRatio": 1,
+      "targets": 6
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroStoneWorker-rightFootAction",
+      "frame": 0,
+      "speedRatio": 1,
+      "targets": 1
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroStreetWalkerAction",
+      "frame": 0,
+      "speedRatio": 1,
+      "targets": 2
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroStreetWalker-leftArm-pivotAction",
+      "frame": 0,
+      "speedRatio": 1,
+      "targets": 1
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroStreetWalker-leftArm-rigAction",
+      "frame": 0,
+      "speedRatio": 1,
+      "targets": 6
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroStreetWalker-leftLeg-pivotAction",
+      "frame": 0,
+      "speedRatio": 1,
+      "targets": 1
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroStreetWalker-leftLeg-rigAction",
+      "frame": 0,
+      "speedRatio": 1,
+      "targets": 6
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroStreetWalker-leftFootAction",
+      "frame": 0,
+      "speedRatio": 1,
+      "targets": 1
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroStreetWalker-rightArm-pivotAction",
+      "frame": 0,
+      "speedRatio": 1,
+      "targets": 1
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroStreetWalker-rightArm-rigAction",
+      "frame": 0,
+      "speedRatio": 1,
+      "targets": 6
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroStreetWalker-rightLeg-pivotAction",
+      "frame": 0,
+      "speedRatio": 1,
+      "targets": 1
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroStreetWalker-rightLeg-rigAction",
+      "frame": 0,
+      "speedRatio": 1,
+      "targets": 6
+    },
+    {
+      "name": "glbAnimatedStreetActors-actorHeroStreetWalker-rightFootAction",
+      "frame": 0,
+      "speedRatio": 1,
+      "targets": 1
+    }
+  ],
+  "quality": "balanced",
+  "bakeId": "hero-street-authored-v2",
+  "interactionAudit": {
+    "name": "districtResident1",
+    "root": [
+      -4.5,
+      0.07500000298023224,
+      64.5
+    ],
+    "camera": [
+      -4.25,
+      1.0250000029802322,
+      67.7
+    ],
+    "target": [
+      -4.5,
+      0.9250000029802322,
+      64.5
+    ],
+    "fov": 0.65
+  }
+}
