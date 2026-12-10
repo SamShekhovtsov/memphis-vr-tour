@@ -1,0 +1,143 @@
+{
+  "date": "2026-10-27",
+  "scope": "Steps7–8: offline fitted garments on existing bones and shared lighting calibration; no simulation, population, route or camera changes",
+  "files": {
+    "apps/web-tour/public/assets/authored/people/hero_female.glb": {
+      "baseline": "content/source-assets/garment-finish-baseline/0.glb",
+      "beforeRaw": "985def4de429f3895f5f3b22a7ed6323d15412bb35159ea27ae3ca2e0a615509",
+      "afterRaw": "0e91898134fb7c9b14d261558306259132ec143a099d14cc13df0f1844ed5c08",
+      "before": "34aa6c643443f4626af7a37c2e10de429f454a7b98aff84174d8951065cfd8b1",
+      "after": "aaddd813f9d43992e6f3da92b21badc900654e315d968bc8c117745367880420"
+    },
+    "apps/web-tour/public/assets/authored/people/crowd/hero_female_lod1.glb": {
+      "baseline": "content/source-assets/garment-finish-baseline/1.glb",
+      "beforeRaw": "830821a5ec79501a98a56c389780b44533d7f01cc23663bd2fb05e0f7496cf28",
+      "afterRaw": "9df84d73196ff8f5f25f8ff206a54724b91fdc71fd2e165436ea0d97366fe140",
+      "before": "032feb94b6f3c8e0db4a31f356d1b5e8ce25956e69aa1ac2b61ef7b1a75b9ef3",
+      "after": "46050962a360b3b4c5037508c349e58d10fb180c129723df20d81b10bc597301"
+    },
+    "apps/web-tour/public/assets/authored/people/crowd/hero_female_lod2.glb": {
+      "baseline": "content/source-assets/garment-finish-baseline/2.glb",
+      "beforeRaw": "0a0f67297c294578146125df39db2a0550ed7cb536e960617cd542cbc9147f1c",
+      "afterRaw": "3c63897074b2172af4056cafa9dfd199ad3dc6d56cf12bb8f5baadb3ea898af3",
+      "before": "d57ae6efd8acbbd496354cf9665d28baf579a244e50493e86c51830aa13afaee",
+      "after": "40df1efe003a4c1164cb29699264f6e91c0edd67d0ec5ce7c921bb071cb20e23"
+    },
+    "apps/web-tour/public/assets/authored/people/hero_male.glb": {
+      "baseline": "content/source-assets/garment-finish-baseline/3.glb",
+      "beforeRaw": "79ce30aa896aa6a1500c829a213b85d4c7ed109f15e220b62cbd08bff9f41fdc",
+      "afterRaw": "f0c0b1f5ba3b47b45bfd34cd1d1274019f54edd978afd07db2776adb793ad0ad",
+      "before": "62042ce171df550644b6df85d1809c0e94a1036ad554a730ccce610e96fbfb2d",
+      "after": "f71cac3bd7e4aee3dc213b6814c7e1cfa43ee09d65ea0ea2db0afab766247fca"
+    },
+    "apps/web-tour/public/assets/authored/people/crowd/hero_male_lod1.glb": {
+      "baseline": "content/source-assets/garment-finish-baseline/4.glb",
+      "beforeRaw": "7b47738e11ba0efa6c965816d251bc2cd81d7ebdad40c9e04fc82528c7fd44f5",
+      "afterRaw": "bc0f817dab610a7db9dbb6a58c41ea5270b84c5af5ef74a640ac67ea948959d8",
+      "before": "a67cf4cde089f05e973961106e47e4743c0e19c0f8b8ed7f182cf548fe26fe71",
+      "after": "de8eb94cfcc3bf49d550a98d5132fd6f9cb4ed7b4ca7663c92960ad87f648842"
+    },
+    "apps/web-tour/public/assets/authored/people/crowd/hero_male_lod2.glb": {
+      "baseline": "content/source-assets/garment-finish-baseline/5.glb",
+      "beforeRaw": "1959e3eba630526923c0121149da2a21282204596164ecd4b6f0a1b45f838e55",
+      "afterRaw": "359133b58601ac108e700bd5dd362ad030307ea15a132bc0446346b9159a3881",
+      "before": "b34e09304a8dbe8cc433b34d836cbcfe9b72e236d24131f9fe67e8e215221302",
+      "after": "10ddb6c89948da24ae053ced14dfab287407a49858c062f65bbea9a4dbf05a23"
+    },
+    "apps/web-tour/public/assets/authored/people/manifest.json": {
+      "baseline": "content/source-assets/garment-finish-baseline/6.snapshot",
+      "beforeRaw": "206863bcd40161c883a5141c0f239231b9debf967545ceda811826866eb8a7d0",
+      "afterRaw": "d4b25652b9bf82872bf0ae38c733f462005c3f7df7635f1ae995bbf1b76f1744",
+      "before": "206863bcd40161c883a5141c0f239231b9debf967545ceda811826866eb8a7d0",
+      "after": "d4b25652b9bf82872bf0ae38c733f462005c3f7df7635f1ae995bbf1b76f1744"
+    },
+    "apps/web-tour/public/assets/authored/people/crowd/manifest.json": {
+      "baseline": "content/source-assets/garment-finish-baseline/7.snapshot",
+      "beforeRaw": "ec0044feb55997db2adf41b538e7897db179dabed339d492b33fcfcf1f03a46d",
+      "afterRaw": "3501eb6887febc2f2399091e8cb0592ceeda9471bdf9557e13932d8ad54afde9",
+      "before": "ec0044feb55997db2adf41b538e7897db179dabed339d492b33fcfcf1f03a46d",
+      "after": "3501eb6887febc2f2399091e8cb0592ceeda9471bdf9557e13932d8ad54afde9"
+    },
+    "content/scene-data/hero-street.daylight.json": {
+      "baseline": "content/source-assets/garment-finish-baseline/8.snapshot",
+      "beforeRaw": "ef46ea81ead2f423aa264107706d75d81a1294c45d66ce2d4b44e03e828eb576",
+      "afterRaw": "92bb55320fc4359c4e26e6a2e385925723d3b89b06c301470788cb8bb4568b24",
+      "before": "ef46ea81ead2f423aa264107706d75d81a1294c45d66ce2d4b44e03e828eb576",
+      "after": "92bb55320fc4359c4e26e6a2e385925723d3b89b06c301470788cb8bb4568b24"
+    },
+    "content/scene-data/hero-street.finish-lighting.json": {
+      "baseline": "content/source-assets/garment-finish-baseline/9.snapshot",
+      "beforeRaw": "e6f787266d40d1bcba34000e04012178d63a057323a95a7ff8c5f466ac1ee4d6",
+      "afterRaw": "5c17357c44ea3d8f1de0e08a299a7ff32bdb59b04d4e47fdf496f5221dfc269e",
+      "before": "1d79ac17110651541a9d0f7c18820a53e0cb6aa7abfb85118d5aea4c94d69cbb",
+      "after": "5c17357c44ea3d8f1de0e08a299a7ff32bdb59b04d4e47fdf496f5221dfc269e"
+    },
+    "apps/web-tour/src/scene/MemphisWhiteWallsScene.ts": {
+      "baseline": "content/source-assets/garment-finish-baseline/10.snapshot",
+      "beforeRaw": "57509d85077a7e2d4805bf27c70a19d3f08c299e08c972ab325076833e67cbe5",
+      "afterRaw": "57509d85077a7e2d4805bf27c70a19d3f08c299e08c972ab325076833e67cbe5",
+      "before": "57509d85077a7e2d4805bf27c70a19d3f08c299e08c972ab325076833e67cbe5",
+      "after": "57509d85077a7e2d4805bf27c70a19d3f08c299e08c972ab325076833e67cbe5"
+    },
+    "tools/lib/character-action-revision.mjs": {
+      "baseline": "content/source-assets/garment-finish-baseline/11.snapshot",
+      "beforeRaw": "acf406d740d207927ee14240232e094c2b044270a757fc4c2b4c3a961845369e",
+      "afterRaw": "85048abac6b0ce1d5ae7a6784587864d2f269e9ae07821b045a62b93306d5e74",
+      "before": "acf406d740d207927ee14240232e094c2b044270a757fc4c2b4c3a961845369e",
+      "after": "85048abac6b0ce1d5ae7a6784587864d2f269e9ae07821b045a62b93306d5e74"
+    },
+    "tools/validate-character-actions.mjs": {
+      "baseline": "content/source-assets/garment-finish-baseline/12.snapshot",
+      "beforeRaw": "3875f1810f420b2cf5d90c6707c657d8529132eb0adf14bdcd40dc7ae23f0b72",
+      "afterRaw": "ca6a70821dd57252d3501d8b86510e67e1eff451b4b6301c0729368c100805d6",
+      "before": "3875f1810f420b2cf5d90c6707c657d8529132eb0adf14bdcd40dc7ae23f0b72",
+      "after": "ca6a70821dd57252d3501d8b86510e67e1eff451b4b6301c0729368c100805d6"
+    },
+    "tools/validate-character-art.mjs": {
+      "baseline": "content/source-assets/garment-finish-baseline/13.snapshot",
+      "beforeRaw": "0d2f298468601c27e4f824abf17191a3a9b073e225f838f66cfbd5ef5a3474d7",
+      "afterRaw": "cb5c4d9334b339bed83d6ad5196a1e52352f493655c8e7f4761e34bc2e907f80",
+      "before": "0d2f298468601c27e4f824abf17191a3a9b073e225f838f66cfbd5ef5a3474d7",
+      "after": "cb5c4d9334b339bed83d6ad5196a1e52352f493655c8e7f4761e34bc2e907f80"
+    },
+    "apps/web-tour/src/scene/RenderingTiers.ts": {
+      "baseline": "content/source-assets/garment-finish-baseline/14.snapshot",
+      "beforeRaw": "0d2e78b230d756fc1cd8788cafd31eea92394313bb7eae0b37bba9a48d7cc2c5",
+      "afterRaw": "aa71b96a129aba150fa8b9edd1e09a39eb5a5e2d3e9565670933f27017c92afd",
+      "before": "0d2e78b230d756fc1cd8788cafd31eea92394313bb7eae0b37bba9a48d7cc2c5",
+      "after": "aa71b96a129aba150fa8b9edd1e09a39eb5a5e2d3e9565670933f27017c92afd"
+    },
+    "tools/validate-street-finish.mjs": {
+      "baseline": "content/source-assets/garment-finish-baseline/15.snapshot",
+      "beforeRaw": "2e38b5519c368fa5143a2704390e5c3c1ba12b7841ff354a384cff6991049200",
+      "afterRaw": "38ba7954055f5154a61da525cfb72a80944e33a6474e5f3b40b7c6699c0c4db8",
+      "before": "2e38b5519c368fa5143a2704390e5c3c1ba12b7841ff354a384cff6991049200",
+      "after": "38ba7954055f5154a61da525cfb72a80944e33a6474e5f3b40b7c6699c0c4db8"
+    }
+  },
+  "artifacts": {
+    "tools/validate-garment-finish.mjs": "b93b0ff2d13a728cc8b67d69d14b40f1c8bf3f24dd0c7f18e7efd240e7f08a2e",
+    "tools/record-garment-finish.mjs": "fb2c04a71ee66e3a4fc2488d095e254353acbf247fdd82b2d23a032c10f3c74f",
+    "tools/benchmark-garment-finish.mjs": "8566e4ec3028644ce9ad8ea1af16db045834d74fd327f8e6d4e4881edcac87e6",
+    "tools/capture-garment-finish.mjs": "0551c14ec9a99a5aa5cc9ffa9b1798821f50f88d659040ae8e807ede040debb2",
+    "tools/lib/garment-finish-revision.mjs": "32d4473f79a58be5b7762068c985015e1ce77866d7b1e477c69cc97d18650016",
+    "tools/export-garment-approved-poses.js": "6b3d8269a566b7bc2b6e0ec2e8ae7214ee0ecefb11d3c3d08f460242af24cd02",
+    "tools/blender/author_garment_finish.py": "09c95f4fcbff6beb6aa0603564d8c3ad6dd58273597d59e77093410e41dcf41a",
+    "tools/blender/audit_garment_finish.py": "e72e84a66064f1be3261dbbee7e98615390c3c826196e3b66546e21a4f53dbcc",
+    "tools/blender/garment_geometry.py": "b70b888b88edc39c8182d5f0a0140e7b253b43b10deb0f04231dc6ff4e42ee48",
+    "tools/blender/test_garment_geometry.py": "403bb6237799d571716174c64a87a13f10f374611f1e3be72624df8a0617baff",
+    "content/source-assets/garment-finish/approved-poses.json": "b0b0521fe2c5dd3cede7cb30edb61ff6a1aac2097e11e4f3b17993b38fcd7570",
+    "content/source-assets/garment-finish/authoring.json": "6dec5f1bb67cfa18969f9eef8a84a4c9e4ee2db5fbbc565409daeb0618690d15",
+    "content/source-assets/garment-finish/female-approved-poses.f32": "75cad17cdacaa8f63f58da060b3f6dba7b03e8a37f181d648e75492980c6be8d",
+    "content/source-assets/garment-finish/female-lod0.blend": "f10df0a96fef921fbbd56ecec3e3bb94e8bf35ff0a07ac2c8585f57e4bc358f1",
+    "content/source-assets/garment-finish/female-lod1.blend": "923a0ed010584af89a42c90d3ee4f0efedd887ebec3bfb8791a5d8b300d2d04f",
+    "content/source-assets/garment-finish/female-lod2.blend": "cabe0e93ce159f8b21d5c01523c3d0bd973f20472b1835cfe925d3a45193ef23",
+    "content/source-assets/garment-finish/male-approved-poses.f32": "6086b8b8e1e9d07a394b113b241cb61e999a56af00e8c1dbb498c45662c19237",
+    "content/source-assets/garment-finish/male-lod0.blend": "b7f0e8c756f6693fd712092d20c0b8b6f83c7e2bad0243839b4858efdd808897",
+    "content/source-assets/garment-finish/male-lod1.blend": "266e4f9d2c2adb19a696b7b7cb9418a2a91029667ac9f61c21040a6efa97840f",
+    "content/source-assets/garment-finish/male-lod2.blend": "ed9c07f96ffad8e01dfadec9ebd2ed5e04fcede42cadf09278c2995b7caccd98",
+    "content/source-assets/garment-finish/pose-audit.json": "6f7c457ffe407d4fa5ba494caa370c09167a2d21b0ca74751c514c86c97acaba",
+    "content/source-assets/garment-finish-baseline/index.json": "4c1c95481db75c0a682d319f6e57ea859ef561957d9275431e21ddfc269d060c",
+    "content/source-assets/garment-finish-baseline/locked.json": "a59e40d2fe06d5fad801d013046da5a09d3230a50528642be7bc9f28f5a8bbb2"
+  }
+}

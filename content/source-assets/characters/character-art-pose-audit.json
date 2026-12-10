@@ -1,0 +1,100 @@
+[
+  {
+    "sex": "female",
+    "pose": "neutral",
+    "concealedFaces": 5775,
+    "outwardRayMisses": 0,
+    "coveragePercent": 100.0
+  },
+  {
+    "sex": "female",
+    "pose": "stride-left",
+    "concealedFaces": 5775,
+    "outwardRayMisses": 0,
+    "coveragePercent": 100.0
+  },
+  {
+    "sex": "female",
+    "pose": "stride-right",
+    "concealedFaces": 5775,
+    "outwardRayMisses": 0,
+    "coveragePercent": 100.0
+  },
+  {
+    "sex": "female",
+    "pose": "bent-knees",
+    "concealedFaces": 5775,
+    "outwardRayMisses": 0,
+    "coveragePercent": 100.0
+  },
+  {
+    "sex": "female",
+    "pose": "reach",
+    "concealedFaces": 5775,
+    "outwardRayMisses": 0,
+    "coveragePercent": 100.0
+  },
+  {
+    "sex": "female",
+    "pose": "lift",
+    "concealedFaces": 5775,
+    "outwardRayMisses": 0,
+    "coveragePercent": 100.0
+  },
+  {
+    "sex": "female",
+    "pose": "torso-turn",
+    "concealedFaces": 5775,
+    "outwardRayMisses": 0,
+    "coveragePercent": 100.0
+  },
+  {
+    "sex": "male",
+    "pose": "neutral",
+    "concealedFaces": 1315,
+    "outwardRayMisses": 0,
+    "coveragePercent": 100.0
+  },
+  {
+    "sex": "male",
+    "pose": "stride-left",
+    "concealedFaces": 1315,
+    "outwardRayMisses": 0,
+    "coveragePercent": 100.0
+  },
+  {
+    "sex": "male",
+    "pose": "stride-right",
+    "concealedFaces": 1315,
+    "outwardRayMisses": 0,
+    "coveragePercent": 100.0
+  },
+  {
+    "sex": "male",
+    "pose": "bent-knees",
+    "concealedFaces": 1315,
+    "outwardRayMisses": 0,
+    "coveragePercent": 100.0
+  },
+  {
+    "sex": "male",
+    "pose": "reach",
+    "concealedFaces": 1315,
+    "outwardRayMisses": 0,
+    "coveragePercent": 100.0
+  },
+  {
+    "sex": "male",
+    "pose": "lift",
+    "concealedFaces": 1315,
+    "outwardRayMisses": 0,
+    "coveragePercent": 100.0
+  },
+  {
+    "sex": "male",
+    "pose": "torso-turn",
+    "concealedFaces": 1315,
+    "outwardRayMisses": 0,
+    "coveragePercent": 100.0
+  }
+]

@@ -1,0 +1,104 @@
+[
+  {
+    "label": "garment-garments-balanced-before-1",
+    "phase": "before",
+    "files": {
+      "apps/web-tour/public/assets/authored/people/hero_female.glb": "985def4de429f3895f5f3b22a7ed6323d15412bb35159ea27ae3ca2e0a615509",
+      "apps/web-tour/public/assets/authored/people/crowd/hero_female_lod1.glb": "830821a5ec79501a98a56c389780b44533d7f01cc23663bd2fb05e0f7496cf28",
+      "apps/web-tour/public/assets/authored/people/crowd/hero_female_lod2.glb": "0a0f67297c294578146125df39db2a0550ed7cb536e960617cd542cbc9147f1c",
+      "apps/web-tour/public/assets/authored/people/hero_male.glb": "79ce30aa896aa6a1500c829a213b85d4c7ed109f15e220b62cbd08bff9f41fdc",
+      "apps/web-tour/public/assets/authored/people/crowd/hero_male_lod1.glb": "7b47738e11ba0efa6c965816d251bc2cd81d7ebdad40c9e04fc82528c7fd44f5",
+      "apps/web-tour/public/assets/authored/people/crowd/hero_male_lod2.glb": "1959e3eba630526923c0121149da2a21282204596164ecd4b6f0a1b45f838e55",
+      "apps/web-tour/public/assets/authored/people/manifest.json": "206863bcd40161c883a5141c0f239231b9debf967545ceda811826866eb8a7d0",
+      "apps/web-tour/public/assets/authored/people/crowd/manifest.json": "ec0044feb55997db2adf41b538e7897db179dabed339d492b33fcfcf1f03a46d",
+      "content/scene-data/hero-street.daylight.json": "ef46ea81ead2f423aa264107706d75d81a1294c45d66ce2d4b44e03e828eb576",
+      "content/scene-data/hero-street.finish-lighting.json": "e6f787266d40d1bcba34000e04012178d63a057323a95a7ff8c5f466ac1ee4d6",
+      "apps/web-tour/src/scene/RenderingTiers.ts": "0d2e78b230d756fc1cd8788cafd31eea92394313bb7eae0b37bba9a48d7cc2c5"
+    }
+  },
+  {
+    "label": "garment-garments-balanced-after-1",
+    "phase": "after",
+    "files": {
+      "apps/web-tour/public/assets/authored/people/hero_female.glb": "0e91898134fb7c9b14d261558306259132ec143a099d14cc13df0f1844ed5c08",
+      "apps/web-tour/public/assets/authored/people/crowd/hero_female_lod1.glb": "9df84d73196ff8f5f25f8ff206a54724b91fdc71fd2e165436ea0d97366fe140",
+      "apps/web-tour/public/assets/authored/people/crowd/hero_female_lod2.glb": "3c63897074b2172af4056cafa9dfd199ad3dc6d56cf12bb8f5baadb3ea898af3",
+      "apps/web-tour/public/assets/authored/people/hero_male.glb": "f0c0b1f5ba3b47b45bfd34cd1d1274019f54edd978afd07db2776adb793ad0ad",
+      "apps/web-tour/public/assets/authored/people/crowd/hero_male_lod1.glb": "bc0f817dab610a7db9dbb6a58c41ea5270b84c5af5ef74a640ac67ea948959d8",
+      "apps/web-tour/public/assets/authored/people/crowd/hero_male_lod2.glb": "359133b58601ac108e700bd5dd362ad030307ea15a132bc0446346b9159a3881",
+      "apps/web-tour/public/assets/authored/people/manifest.json": "d4b25652b9bf82872bf0ae38c733f462005c3f7df7635f1ae995bbf1b76f1744",
+      "apps/web-tour/public/assets/authored/people/crowd/manifest.json": "3501eb6887febc2f2399091e8cb0592ceeda9471bdf9557e13932d8ad54afde9",
+      "content/scene-data/hero-street.daylight.json": "ef46ea81ead2f423aa264107706d75d81a1294c45d66ce2d4b44e03e828eb576",
+      "content/scene-data/hero-street.finish-lighting.json": "e6f787266d40d1bcba34000e04012178d63a057323a95a7ff8c5f466ac1ee4d6",
+      "apps/web-tour/src/scene/RenderingTiers.ts": "0d2e78b230d756fc1cd8788cafd31eea92394313bb7eae0b37bba9a48d7cc2c5"
+    }
+  },
+  {
+    "label": "garment-garments-balanced-after-2",
+    "phase": "after",
+    "files": {
+      "apps/web-tour/public/assets/authored/people/hero_female.glb": "0e91898134fb7c9b14d261558306259132ec143a099d14cc13df0f1844ed5c08",
+      "apps/web-tour/public/assets/authored/people/crowd/hero_female_lod1.glb": "9df84d73196ff8f5f25f8ff206a54724b91fdc71fd2e165436ea0d97366fe140",
+      "apps/web-tour/public/assets/authored/people/crowd/hero_female_lod2.glb": "3c63897074b2172af4056cafa9dfd199ad3dc6d56cf12bb8f5baadb3ea898af3",
+      "apps/web-tour/public/assets/authored/people/hero_male.glb": "f0c0b1f5ba3b47b45bfd34cd1d1274019f54edd978afd07db2776adb793ad0ad",
+      "apps/web-tour/public/assets/authored/people/crowd/hero_male_lod1.glb": "bc0f817dab610a7db9dbb6a58c41ea5270b84c5af5ef74a640ac67ea948959d8",
+      "apps/web-tour/public/assets/authored/people/crowd/hero_male_lod2.glb": "359133b58601ac108e700bd5dd362ad030307ea15a132bc0446346b9159a3881",
+      "apps/web-tour/public/assets/authored/people/manifest.json": "d4b25652b9bf82872bf0ae38c733f462005c3f7df7635f1ae995bbf1b76f1744",
+      "apps/web-tour/public/assets/authored/people/crowd/manifest.json": "3501eb6887febc2f2399091e8cb0592ceeda9471bdf9557e13932d8ad54afde9",
+      "content/scene-data/hero-street.daylight.json": "ef46ea81ead2f423aa264107706d75d81a1294c45d66ce2d4b44e03e828eb576",
+      "content/scene-data/hero-street.finish-lighting.json": "e6f787266d40d1bcba34000e04012178d63a057323a95a7ff8c5f466ac1ee4d6",
+      "apps/web-tour/src/scene/RenderingTiers.ts": "0d2e78b230d756fc1cd8788cafd31eea92394313bb7eae0b37bba9a48d7cc2c5"
+    }
+  },
+  {
+    "label": "garment-garments-balanced-before-2",
+    "phase": "before",
+    "files": {
+      "apps/web-tour/public/assets/authored/people/hero_female.glb": "985def4de429f3895f5f3b22a7ed6323d15412bb35159ea27ae3ca2e0a615509",
+      "apps/web-tour/public/assets/authored/people/crowd/hero_female_lod1.glb": "830821a5ec79501a98a56c389780b44533d7f01cc23663bd2fb05e0f7496cf28",
+      "apps/web-tour/public/assets/authored/people/crowd/hero_female_lod2.glb": "0a0f67297c294578146125df39db2a0550ed7cb536e960617cd542cbc9147f1c",
+      "apps/web-tour/public/assets/authored/people/hero_male.glb": "79ce30aa896aa6a1500c829a213b85d4c7ed109f15e220b62cbd08bff9f41fdc",
+      "apps/web-tour/public/assets/authored/people/crowd/hero_male_lod1.glb": "7b47738e11ba0efa6c965816d251bc2cd81d7ebdad40c9e04fc82528c7fd44f5",
+      "apps/web-tour/public/assets/authored/people/crowd/hero_male_lod2.glb": "1959e3eba630526923c0121149da2a21282204596164ecd4b6f0a1b45f838e55",
+      "apps/web-tour/public/assets/authored/people/manifest.json": "206863bcd40161c883a5141c0f239231b9debf967545ceda811826866eb8a7d0",
+      "apps/web-tour/public/assets/authored/people/crowd/manifest.json": "ec0044feb55997db2adf41b538e7897db179dabed339d492b33fcfcf1f03a46d",
+      "content/scene-data/hero-street.daylight.json": "ef46ea81ead2f423aa264107706d75d81a1294c45d66ce2d4b44e03e828eb576",
+      "content/scene-data/hero-street.finish-lighting.json": "e6f787266d40d1bcba34000e04012178d63a057323a95a7ff8c5f466ac1ee4d6",
+      "apps/web-tour/src/scene/RenderingTiers.ts": "0d2e78b230d756fc1cd8788cafd31eea92394313bb7eae0b37bba9a48d7cc2c5"
+    }
+  },
+  {
+    "label": "garment-garments-balanced-before-3",
+    "phase": "before",
+    "files": {
+      "apps/web-tour/public/assets/authored/people/hero_female.glb": "985def4de429f3895f5f3b22a7ed6323d15412bb35159ea27ae3ca2e0a615509",
+      "apps/web-tour/public/assets/authored/people/crowd/hero_female_lod1.glb": "830821a5ec79501a98a56c389780b44533d7f01cc23663bd2fb05e0f7496cf28",
+      "apps/web-tour/public/assets/authored/people/crowd/hero_female_lod2.glb": "0a0f67297c294578146125df39db2a0550ed7cb536e960617cd542cbc9147f1c",
+      "apps/web-tour/public/assets/authored/people/hero_male.glb": "79ce30aa896aa6a1500c829a213b85d4c7ed109f15e220b62cbd08bff9f41fdc",
+      "apps/web-tour/public/assets/authored/people/crowd/hero_male_lod1.glb": "7b47738e11ba0efa6c965816d251bc2cd81d7ebdad40c9e04fc82528c7fd44f5",
+      "apps/web-tour/public/assets/authored/people/crowd/hero_male_lod2.glb": "1959e3eba630526923c0121149da2a21282204596164ecd4b6f0a1b45f838e55",
+      "apps/web-tour/public/assets/authored/people/manifest.json": "206863bcd40161c883a5141c0f239231b9debf967545ceda811826866eb8a7d0",
+      "apps/web-tour/public/assets/authored/people/crowd/manifest.json": "ec0044feb55997db2adf41b538e7897db179dabed339d492b33fcfcf1f03a46d",
+      "content/scene-data/hero-street.daylight.json": "ef46ea81ead2f423aa264107706d75d81a1294c45d66ce2d4b44e03e828eb576",
+      "content/scene-data/hero-street.finish-lighting.json": "e6f787266d40d1bcba34000e04012178d63a057323a95a7ff8c5f466ac1ee4d6",
+      "apps/web-tour/src/scene/RenderingTiers.ts": "0d2e78b230d756fc1cd8788cafd31eea92394313bb7eae0b37bba9a48d7cc2c5"
+    }
+  },
+  {
+    "label": "garment-garments-balanced-after-3",
+    "phase": "after",
+    "files": {
+      "apps/web-tour/public/assets/authored/people/hero_female.glb": "0e91898134fb7c9b14d261558306259132ec143a099d14cc13df0f1844ed5c08",
+      "apps/web-tour/public/assets/authored/people/crowd/hero_female_lod1.glb": "9df84d73196ff8f5f25f8ff206a54724b91fdc71fd2e165436ea0d97366fe140",
+      "apps/web-tour/public/assets/authored/people/crowd/hero_female_lod2.glb": "3c63897074b2172af4056cafa9dfd199ad3dc6d56cf12bb8f5baadb3ea898af3",
+      "apps/web-tour/public/assets/authored/people/hero_male.glb": "f0c0b1f5ba3b47b45bfd34cd1d1274019f54edd978afd07db2776adb793ad0ad",
+      "apps/web-tour/public/assets/authored/people/crowd/hero_male_lod1.glb": "bc0f817dab610a7db9dbb6a58c41ea5270b84c5af5ef74a640ac67ea948959d8",
+      "apps/web-tour/public/assets/authored/people/crowd/hero_male_lod2.glb": "359133b58601ac108e700bd5dd362ad030307ea15a132bc0446346b9159a3881",
+      "apps/web-tour/public/assets/authored/people/manifest.json": "d4b25652b9bf82872bf0ae38c733f462005c3f7df7635f1ae995bbf1b76f1744",
+      "apps/web-tour/public/assets/authored/people/crowd/manifest.json": "3501eb6887febc2f2399091e8cb0592ceeda9471bdf9557e13932d8ad54afde9",
+      "content/scene-data/hero-street.daylight.json": "ef46ea81ead2f423aa264107706d75d81a1294c45d66ce2d4b44e03e828eb576",
+      "content/scene-data/hero-street.finish-lighting.json": "e6f787266d40d1bcba34000e04012178d63a057323a95a7ff8c5f466ac1ee4d6",
+      "apps/web-tour/src/scene/RenderingTiers.ts": "0d2e78b230d756fc1cd8788cafd31eea92394313bb7eae0b37bba9a48d7cc2c5"
+    }
+  }
+]

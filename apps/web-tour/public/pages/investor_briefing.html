@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#152d30">
+  <title>Ancient Memphis — Investor &amp; Venture Partner Brief</title>
+  <meta name="description" content="Walk into history. Discover Ancient Memphis: a VR-first living-history project, its browser prototype, proposed applications and business model.">
+  <link rel="stylesheet" href="investor-briefing/briefing.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the investor brief</a>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="/">EGYPT VR TOUR</a>
+    <div class="toplinks"><a href="/">Explore the browser tour ↗</a><a href="investor-briefing/Ancient_Memphis_Investor_Brief.pdf" download>Download the PDF ↓</a></div>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="vision-title">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="wordmark" aria-label="Ancient Memphis. Walk into history.">
+          <svg viewBox="0 0 105 125" fill="none" stroke="#ddb779" stroke-width="3.5" aria-hidden="true"><circle cx="51" cy="33" r="16.5"/><path d="M6 91.5 16.5 15H37.5V81M64.5 81V15H85.5L96 91.5M4.5 100.5C33 88.5 61.5 109.5 96 97.5"/></svg>
+          <div><span>ANCIENT MEMPHIS</span><small>WALK INTO HISTORY</small></div>
+        </div>
+        <p class="eyebrow">A walk through the White Walls</p>
+        <h1 id="vision-title">The past becomes a place you can enter.</h1>
+        <p class="intro">A VR-first living-history start-up: put on a headset and enter a historically plausible ancient Memphis district, from the Nile landing to the early Ptah precinct.</p>
+        <p><strong>The flagship:</strong> a high-end, immersive headset experience.<br><strong>The companion:</strong> a simplified tour in your browser.</p>
+        <div class="actions"><a class="button primary" href="#headsets">Discover the VR vision</a><a class="button" href="/">Try the browser prototype ↗</a></div>
+        <div class="edition"><p class="eyebrow">VR-first vision / working browser prototype</p><p class="small">Investor &amp; venture partner brief<br>Source edition: <time datetime="2026-10-22">22 October 2026</time></p></div>
+      </div>
+      <figure><a href="investor-briefing/cinematic-memphis.jpg"><img src="investor-briefing/cinematic-memphis.jpg" alt="Supplied cinematic reference: a sunlit ancient Egyptian street with residents and a pyramid in the distance" fetchpriority="high" width="839" height="1500"></a><figcaption>VISUAL QUALITY REFERENCE · NOT PRODUCT FOOTAGE</figcaption></figure>
+    </div>
+  </section>
+  <nav class="section-nav" aria-label="Briefing sections"><div class="wrap"><a href="#headsets">01 / Headsets</a><a href="#technology">02 / Technology</a><a href="#prototype">03 / Prototype</a><a href="#applications">04 / Applications</a><a href="#business">05 / Business model</a><a href="#milestones">06 / Milestones</a><a href="#visuals">07 / Visual ambition</a></div></nav>
+
+  <section class="section" id="headsets" aria-labelledby="headsets-title"><div class="wrap">
+    <p class="eyebrow">The flagship / immersive VR</p><h2 id="headsets-title">Put on a headset. Step into ancient Memphis.</h2>
+    <p class="intro">The core product vision is presence: looking around a life-size ancient city, sensing its scale and exploring it from within.</p>
+    <div class="grid three">
+      <figure class="device"><img src="investor-briefing/oculus-rift.jpg" alt="Oculus Rift CV1 headset, front view" loading="lazy" width="1900" height="1312"><figcaption><h3>Oculus Rift</h3><p class="eyebrow">PC VR reference</p><p>Illustrates the PC-connected VR experience: an immersive view into a world rendered by a computer.</p></figcaption></figure>
+      <figure class="device"><img src="investor-briefing/meta-quest-3.jpg" alt="Meta Quest 3 headset with controllers on a display stand" loading="lazy" width="1900" height="1425"><figcaption><h3>Meta Quest 3</h3><p class="eyebrow">Standalone VR target</p><p>A proposed route to accessible headset experiences at home, in classrooms and at cultural venues.</p></figcaption></figure>
+      <figure class="device"><img src="investor-briefing/apple-vision-pro.jpg" alt="Apple Vision Pro headset facing left" loading="lazy" width="1900" height="1425"><figcaption><h3>Apple Vision Pro</h3><p class="eyebrow">Spatial computing opportunity</p><p>A potential premium immersive edition, requiring a dedicated visionOS delivery and validation path.</p></figcaption></figure>
+    </div>
+    <p class="note"><strong>Experience goal:</strong> stereoscopic depth, natural head movement, spatial sound and comfortable exploration. Hardware shown illustrates the vision; compatibility is not yet certified. Rift is a legacy PC VR reference, not the proposed launch device.</p>
+    <p class="small">Photos, resized: <a href="https://commons.wikimedia.org/wiki/File:Oculus-Rift-CV1-Headset-Front.jpg">Rift: Evan-Amos, public domain</a>; <a href="https://commons.wikimedia.org/wiki/File:Meta_Quest_3_-_1.jpg">Quest 3: Kyu3a</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; <a href="https://commons.wikimedia.org/wiki/File:Vision_Pro_-_Facing_left.jpg">Vision Pro: Hay Kranen</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. No manufacturer endorsement implied.</p>
+  </div></section>
+
+  <section class="section tinted tech" id="technology" aria-labelledby="technology-title"><div class="wrap">
+    <p class="eyebrow">How it is built / two delivery paths</p><h2 id="technology-title">One historical world. VR first. Browser alongside.</h2><p class="intro">A shared content foundation keeps the historical story consistent while each version is tuned for its device and audience.</p>
+    <div class="foundation"><p class="eyebrow">Shared content &amp; production tools</p><p>Historical research · Evidence records · Scene and route data · 3D assets · Source provenance</p></div>
+    <div class="grid two">
+      <article class="card"><p class="eyebrow">01 / Flagship headset experience</p><h3>Unreal Engine / Unity</h3><p>The planned high-end VR path: cinematic environments, detailed materials, lifelike animation, spatial audio and headset-specific interaction and comfort.</p><p class="small"><strong>Engine strategy:</strong> Unreal is the primary target; Unity is an alternative adapter for platform or production needs.</p></article>
+      <article class="card"><p class="eyebrow">02 / Simplified browser companion</p><h3>TypeScript + Babylon.js</h3><p>A lighter experience designed for laptop browsers and broad access. WebGL today, with a WebGL-WebGPU direction for future rendering development.</p><p class="small"><strong>Role:</strong> easy discovery, demonstrations and learning access. The existing browser prototype can request WebXR.</p></article>
+    </div>
+    <p class="note"><strong>Implementation status in this brief:</strong> browser prototype and shared data contracts. Unreal remains a project shell; Unity is reserved. Engine import bridges, headset-specific builds and performance/comfort validation are production milestones, not completed features.</p>
+  </div></section>
+
+  <section class="section" id="prototype" aria-labelledby="prototype-title"><div class="wrap">
+    <p class="eyebrow">The prototype today / foundation for VR</p><h2 id="prototype-title">A small world. A credible foundation.</h2><p class="intro">A calm first-person walk through living history, with a configured 210-second guided route and optional exploration.</p>
+    <div class="grid three gallery">
+      <figure class="shot"><a href="investor-briefing/prototype-threshold.jpg"><img src="investor-briefing/prototype-threshold.jpg" alt="Browser prototype screenshot showing the White Walls threshold and its historical evidence panel" loading="lazy" width="1900" height="1021"></a><figcaption>01 / White Walls threshold</figcaption></figure>
+      <figure class="shot"><a href="investor-briefing/prototype-craftsmen.jpg"><img src="investor-briefing/prototype-craftsmen.jpg" alt="Browser prototype screenshot of the craftsmen area, workshops and an evidence panel" loading="lazy" width="1900" height="1021"></a><figcaption>02 / Craftsmen area</figcaption></figure>
+      <figure class="shot"><a href="investor-briefing/prototype-ptah.jpg"><img src="investor-briefing/prototype-ptah.jpg" alt="Browser prototype screenshot looking along the approach into the early Ptah precinct" loading="lazy" width="1900" height="1021"></a><figcaption>03 / Early Ptah precinct</figcaption></figure>
+    </div>
+    <div class="grid three subsection">
+      <article><h3>Current prototype</h3><p>Browser-rendered district, route playback, ambient movement and soundscape controls. Compatible browsers can request a WebXR session.</p></article>
+      <article><h3>Trust as a product feature</h3><div class="status" aria-label="Evidence categories"><span>Confirmed</span><span>Inferred</span><span>Speculative</span></div><p>An evidence view separates reconstruction confidence levels, with claim-level notes and source links.</p></article>
+      <article><h3>What comes next</h3><p>Cinematic materials, natural character motion and headset comfort validation. Unreal is a project shell; Unity is reserved. Neither is a finished VR release.</p></article>
+    </div>
+    <p class="small">User-supplied browser screenshots from the source brief. Select any image to view it at full size. Prototype visuals are distinct from the supplied reference imagery.</p>
+  </div></section>
+
+  <section class="section" id="applications" aria-labelledby="applications-title"><div class="wrap">
+    <p class="eyebrow">Who it can serve</p><h2 id="applications-title">One reconstructed district. Several doors in.</h2><p class="intro">Proposed initial focus: immersive VR at cultural and education venues, supported by an accessible browser preview.</p>
+    <div class="grid two">
+      <article class="card"><p class="eyebrow">01 / Cultural interpretation</p><h3>Museums &amp; heritage venues</h3><p>An immersive introduction before visitors encounter collections or ruins.</p><p class="small"><strong>Buyer:</strong> exhibitions or digital interpretation team.<br>Paid pilot, then a venue content licence.</p></article>
+      <article class="card"><p class="eyebrow">02 / Learning</p><h3>Schools &amp; universities</h3><p>A guided visual setting for discussing daily life and how historical evidence is interpreted.</p><p class="small"><strong>Buyer:</strong> department, school or learning provider.<br>Annual institutional access plus teaching packs.</p></article>
+      <article class="card"><p class="eyebrow">03 / Travel</p><h3>Tourism &amp; cultural travel</h3><p>A preview of ancient urban life before a trip, or an interpretive experience on location.</p><p class="small"><strong>Buyer:</strong> visitor centre, tour operator or hotel group.<br>Branded licence or bundled visitor access.</p></article>
+      <article class="card"><p class="eyebrow">04 / Exploration</p><h3>History enthusiasts &amp; VR venues</h3><p>A focused, atmospheric journey for curious audiences and future headset visitors.</p><p class="small"><strong>Buyer:</strong> individual visitor or venue operator.<br>Premium episodes; later ticketed VR sessions.</p></article>
+    </div>
+    <p class="note"><strong>Category precedent:</strong> the source brief cites Excurio’s <a href="https://www.excurio.com/en/horizon-of-khufu/">Horizon of Khufu</a>, an immersive Egyptian heritage experience. This establishes a relevant category, not demand or revenue for this project.</p><p><strong>Positioning hypothesis:</strong> headset presence + everyday city life + transparent evidence.</p>
+  </div></section>
+
+  <section class="section tinted" id="business" aria-labelledby="business-title"><div class="wrap">
+    <p class="eyebrow">Proposed monetization</p><h2 id="business-title">Sell a place to explore. License a world to teach.</h2><p class="intro">Build toward paid VR venue and institutional pilots; use the browser companion for discovery, demonstrations and wider reach.</p>
+    <div class="commercial">
+      <article><h3>Institutional licences</h3><p><span class="label">Commercial design</span>Paid pilot → annual site or institution licence. Charge separately for onboarding and localisation.</p><p><span class="label">What must be proven</span>Renewal intent, manageable support effort and repeat use by teachers or visitors.</p></article>
+      <article><h3>Premium consumer tours</h3><p><span class="label">Commercial design</span>Free short preview → one-time paid episode or multi-tour bundle. Subscriptions only after a larger catalogue exists.</p><p><span class="label">What must be proven</span>Conversion, acquisition cost, completion and willingness to buy another journey.</p></article>
+      <article><h3>Venue VR distribution</h3><p><span class="label">Commercial design</span>Content licence and/or per-ticket share with an operating partner once headset delivery is validated.</p><p><span class="label">What must be proven</span>Comfort, session throughput, reliable operation and partner economics.</p></article>
+      <article><h3>Commissioned experiences</h3><p><span class="label">Commercial design</span>Funded adaptations for museums or destinations, with reusable content and rights agreed in the contract.</p><p><span class="label">What must be proven</span>Delivery margin, controlled scope and a repeatable production process.</p></article>
+    </div>
+    <p class="note"><strong>Economic discipline:</strong> track net receipts after platform fees or partner share, hosting, support and content upkeep. Recover research and production costs across repeat licences before expanding the catalogue.</p><p class="small"><strong>Status:</strong> these are proposals. No pricing, revenue, customers or signed partnerships were substantiated by the repository review behind this brief.</p>
+  </div></section>
+
+  <section class="section" id="milestones" aria-labelledby="milestones-title"><div class="wrap">
+    <p class="eyebrow">The next investable milestone</p><h2 id="milestones-title">From browser prototype to flagship VR pilot.</h2><p class="intro">Fund a cinematic headset experience, prove comfort and performance, and test its commercial value with real partners.</p>
+    <div class="grid three">
+      <article class="milestone"><p class="eyebrow">Build</p><h3>A cinematic VR slice</h3><p>Bring the locked hero street into the chosen VR engine. Develop materials, lighting, natural motion, spatial sound and headset interaction.</p></article>
+      <article class="milestone"><p class="eyebrow">Validate</p><h3>A headset-ready experience</h3><p>Test frame rate, input, seated/standing use and comfortable locomotion on chosen headsets. Add reviewed narration and learning content.</p></article>
+      <article class="milestone"><p class="eyebrow">Commercialise</p><h3>A paid institutional pilot</h3><p>Recruit pilot partners, instrument completion and satisfaction, test pricing, and seek renewal or expansion commitments.</p></article>
+    </div>
+    <div class="grid two subsection"><p><strong>Reusable foundation.</strong> TypeScript/Babylon.js browser runtime, shared route and evidence contracts, source register and generated asset pipeline. Reuse across future engines is an architectural intention, not yet proven production portability.</p><p><strong>Execution risks.</strong> Visual quality remains below the references. Headset performance and comfort need testing; historical review and media rights need clearance. The reviewed app has no established billing or commercial analytics flow.</p></div>
+    <aside class="invite"><p><strong>Partner invitation:</strong> fund the flagship VR slice, supply curatorial expertise or host a headset pilot. Funding size, team plan and delivery dates should follow a costed production scope; no forecast or investment return is implied.</p></aside>
+  </div></section>
+
+  <section class="section" id="visuals" aria-labelledby="visuals-title"><div class="wrap">
+    <p class="eyebrow">Visual ambition / supplied references</p><h2 id="visuals-title">The feeling: “I was there.”</h2><p class="intro">Warm light, tactile surfaces, atmospheric depth and everyday life. These images communicate ambition; they are not current application output.</p>
+    <div class="grid gallery gallery-five">
+      <figure><a href="investor-briefing/street-life.jpg"><img src="investor-briefing/street-life.jpg" loading="lazy" alt="Reference: everyday street life and crafts under fabric awnings" width="490" height="873"></a><figcaption>Street life &amp; material detail</figcaption></figure>
+      <figure><a href="investor-briefing/urban-scale.jpg"><img src="investor-briefing/urban-scale.jpg" loading="lazy" alt="Reference: an imagined Egyptian city with a temple and river" width="387" height="516"></a><figcaption>Urban scale</figcaption></figure>
+      <figure><a href="investor-briefing/crowds-light.jpg"><img src="investor-briefing/crowds-light.jpg" loading="lazy" alt="Reference: a crowded city procession in golden light" width="335" height="597"></a><figcaption>Crowds &amp; light</figcaption></figure>
+      <figure><a href="investor-briefing/atmosphere.jpg"><img src="investor-briefing/atmosphere.jpg" loading="lazy" alt="Reference: a monumental street with palms and warm atmospheric light" width="384" height="672"></a><figcaption>Atmosphere</figcaption></figure>
+      <figure><a href="investor-briefing/depth-colour.jpg"><img src="investor-briefing/depth-colour.jpg" loading="lazy" alt="Reference: obelisk and river channel in an imagined ancient city" width="418" height="733"></a><figcaption>Depth &amp; colour</figcaption></figure>
+    </div>
+    <p class="note">Visual references span different periods and artistic interpretations, including New Kingdom and monumental imagery. They guide mood only; the product remains scoped to Early Dynastic / Old Kingdom Memphis.</p>
+  </div></section>
+
+  <section class="section" id="references" aria-labelledby="references-title"><div class="wrap">
+    <p class="eyebrow">Reference collection / supplied imagery</p><h2 id="references-title">A shared visual language for the next chapter.</h2><p class="intro">Architecture, riverfront life, colour and composition: a compact visual brief for production and investor discussion.</p>
+    <div class="grid gallery gallery-four">
+      <figure><a href="investor-briefing/memphis-1.jpg"><img src="investor-briefing/memphis-1.jpg" alt="Memphis 1 reference: a processional avenue lined with statues" loading="lazy" width="563" height="317"></a><figcaption>Memphis 1 / Processional avenue</figcaption></figure>
+      <figure><a href="investor-briefing/memphis-2.jpg"><img src="investor-briefing/memphis-2.jpg" alt="Memphis 2 reference: illustrated Djoser pyramid complex" loading="lazy" width="1024" height="576"></a><figcaption>Memphis 2 / Pyramid complex</figcaption></figure>
+      <figure><a href="investor-briefing/memphis-3.jpg"><img src="investor-briefing/memphis-3.jpg" alt="Memphis 3 reference: imagined temple architecture overlooking a settlement" loading="lazy" width="1080" height="576"></a><figcaption>Memphis 3 / City and temple</figcaption></figure>
+      <figure><a href="investor-briefing/memphis-4.jpg"><img src="investor-briefing/memphis-4.jpg" alt="Memphis 4 reference: illustrated city panorama and historical map composition" loading="lazy" width="1024" height="459"></a><figcaption>Memphis 4 / City panorama</figcaption></figure>
+      <figure><a href="investor-briefing/memphis-5.jpg"><img src="investor-briefing/memphis-5.jpg" alt="Memphis 5 reference: a royal terrace overlooking a river city" loading="lazy" width="686" height="386"></a><figcaption>Memphis 5 / River city</figcaption></figure>
+      <figure><a href="investor-briefing/memphis-6.jpg"><img src="investor-briefing/memphis-6.jpg" alt="Memphis 6 reference: boats and residents along an imagined waterfront" loading="lazy" width="800" height="533"></a><figcaption>Memphis 6 / Waterfront life</figcaption></figure>
+      <figure><a href="investor-briefing/memphis-7.jpg"><img src="investor-briefing/memphis-7.jpg" alt="Memphis 7 reference: illustrated monumental temple facade" loading="lazy" width="1000" height="659"></a><figcaption>Memphis 7 / Temple facade</figcaption></figure>
+      <figure><a href="investor-briefing/memphis-12.jpg"><img src="investor-briefing/memphis-12.jpg" alt="Memphis 12 reference: an artistic riverside architectural scene" loading="lazy" width="800" height="448"></a><figcaption>Memphis 12 / Riverside composition</figcaption></figure>
+    </div>
+    <p class="note">All reference imagery was supplied by the project owner; original creator marks are retained. Ownership and redistribution permissions have not been verified. Clear permissions or replace references with owned/licensed art before public promotion. These are not archaeological proof, licensed runtime assets or finished product screenshots.</p>
+    <details class="credits"><summary>About this edition, review basis &amp; sources</summary><div class="small"><p>This page converts the nine-page investor brief updated 22 October 2026. Its statements and screenshots retain that edition’s scope; this is not a new technical audit or a replacement for the separate business plan.</p><p><strong>Review basis, 8 October 2026:</strong> CODEx_handoff.MD; README.md; README_ABOUT.MD; browser UI and scene code; shared contracts; tour/evidence manifests; engine notes and production roadmap. The source brief records static checks in companion review notes; no headset test was performed.</p><p><strong>Category source:</strong> <a href="https://www.excurio.com/en/horizon-of-khufu/">Excurio: Horizon of Khufu</a>, consulted 8 October 2026. No partnership with Excurio is represented.</p><p>Hardware image credits and licence links appear in the headset section. All photographs and screenshots were extracted from the supplied PDF without removing creator marks.</p><p>HTML edition prepared 10 December 2026. <a href="investor-briefing/Ancient_Memphis_Investor_Brief.pdf" download>Download the original investor brief.</a></p></div></details>
+  </div></section>
+</main>
+<footer class="footer"><div class="wrap"><div><p class="brand">ANCIENT MEMPHIS</p><p class="small">Walk into history. Investor &amp; venture partner brief.</p></div><div><a href="#main">Back to the beginning ↑</a><br><a href="/">Explore the browser tour ↗</a></div></div></footer>
+</body>
+</html>

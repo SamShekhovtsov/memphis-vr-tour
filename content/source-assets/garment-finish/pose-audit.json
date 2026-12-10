@@ -1,0 +1,116 @@
+[
+  {
+    "sex": "female",
+    "level": 0,
+    "actualAtlasPoses": 83,
+    "coverageMisses": [],
+    "minimumSectionAreaRatio": 0.8051454637259455,
+    "maximumEdgeStretchRatio": 1.5101868144736088,
+    "minimumTriangleAreaRatio": 0.39982670609716436,
+    "sampledNearestNormalDepthDiagnostic": 0.0642985925078392,
+    "nearestNormalWitness": {
+      "pose": "live-Carrier-40",
+      "mesh": "wrapped-linen",
+      "point": [
+        -0.0675258793081142,
+        0.9244388671276925,
+        -0.1535411241592094
+      ]
+    }
+  },
+  {
+    "sex": "female",
+    "level": 1,
+    "actualAtlasPoses": 83,
+    "coverageMisses": [],
+    "minimumSectionAreaRatio": 0.8011700670669342,
+    "maximumEdgeStretchRatio": 1.5123284999992046,
+    "minimumTriangleAreaRatio": 0.23371316296796701,
+    "sampledNearestNormalDepthDiagnostic": 0.06117266044020653,
+    "nearestNormalWitness": {
+      "pose": "live-Carrier-40",
+      "mesh": "wrapped-linen",
+      "point": [
+        -0.057169433303051305,
+        0.926678743720315,
+        -0.15447034485040823
+      ]
+    }
+  },
+  {
+    "sex": "female",
+    "level": 2,
+    "actualAtlasPoses": 83,
+    "coverageMisses": [],
+    "minimumSectionAreaRatio": 0.8041090303590913,
+    "maximumEdgeStretchRatio": 1.4215324366353832,
+    "minimumTriangleAreaRatio": 0.42398712487465784,
+    "sampledNearestNormalDepthDiagnostic": 0.07881522018578835,
+    "nearestNormalWitness": {
+      "pose": "socialize-20",
+      "mesh": "linen-bodice",
+      "point": [
+        -0.1570377830020698,
+        1.1995898814155832,
+        0.1654052785776562
+      ]
+    }
+  },
+  {
+    "sex": "male",
+    "level": 0,
+    "actualAtlasPoses": 85,
+    "coverageMisses": [],
+    "minimumSectionAreaRatio": 0.8488645526572451,
+    "maximumEdgeStretchRatio": 1.4986469872230714,
+    "minimumTriangleAreaRatio": 0.15001291843339495,
+    "sampledNearestNormalDepthDiagnostic": 0.04084440282278479,
+    "nearestNormalWitness": {
+      "pose": "live-StoneWorker-100",
+      "mesh": "wrapped-linen",
+      "point": [
+        -0.003590450044858937,
+        0.7635965426726048,
+        0.2546972351983439
+      ]
+    }
+  },
+  {
+    "sex": "male",
+    "level": 1,
+    "actualAtlasPoses": 85,
+    "coverageMisses": [],
+    "minimumSectionAreaRatio": 0.8536091075886674,
+    "maximumEdgeStretchRatio": 1.4705974080789523,
+    "minimumTriangleAreaRatio": 0.14042112293795975,
+    "sampledNearestNormalDepthDiagnostic": 0.037907601334154606,
+    "nearestNormalWitness": {
+      "pose": "live-StoneWorker-100",
+      "mesh": "wrapped-linen",
+      "point": [
+        -0.021136538113740777,
+        0.763719355892476,
+        0.2548280988725604
+      ]
+    }
+  },
+  {
+    "sex": "male",
+    "level": 2,
+    "actualAtlasPoses": 85,
+    "coverageMisses": [],
+    "minimumSectionAreaRatio": 0.8311543286646286,
+    "maximumEdgeStretchRatio": 1.2732388978625935,
+    "minimumTriangleAreaRatio": 0.06786896187457564,
+    "sampledNearestNormalDepthDiagnostic": 0.07013669912703335,
+    "nearestNormalWitness": {
+      "pose": "half-inspect-24",
+      "mesh": "wrapped-linen",
+      "point": [
+        -0.20598038168021265,
+        0.8220876708356757,
+        -0.11163643941759989
+      ]
+    }
+  }
+]

@@ -22,6 +22,9 @@
 **/*.gif
 **/*.webp
 
+# Investor briefing: intentional static images extracted from the approved PDF.
+!apps/web-tour/public/pages/investor-briefing/*.jpg
+
 # Generated asset workspaces.
 **/content/generated/
 **/content/processed/*
@@ -68,3 +71,30 @@
 
 # Reproducible resident captures; exact reports are archived losslessly below.
 /docs/design/screenshots/*purposeful*.json
+
+# Character-art raw reports are losslessly archived with SHA-256 in performance/character-art.
+/docs/design/screenshots/*character-art*.json
+/docs/design/screenshots/*character-female*.json
+/docs/design/screenshots/*character-male*.json
+/docs/design/screenshots/*character-normal-diagnostic*.json
+/docs/design/screenshots/*character-shadow-diagnostic*.json
+/tools/.character-art-benchmark-*.mjs
+
+# Character surface capture JSON is archived losslessly under performance/character-surface.
+/docs/design/screenshots/*character-surface*.json
+/tools/.character-surface-benchmark-*.mjs
+
+# Character-action raw captures are archived losslessly with their comparison report.
+/docs/design/screenshots/*character-actions*.json
+/docs/design/screenshots/*character-action-*.json
+/docs/design/screenshots/*character-polish*.json
+/tools/.character-action-benchmark-*.mjs
+/tools/.capture-character-actions-motion.mjs
+/tools/.encode-character-actions-motion.py
+
+# Raw garment captures are archived losslessly with the comparison report.
+/docs/design/screenshots/*garment*.json
+/tools/.garment-*.log
+/tools/.garment-benchmark-*.mjs
+/tools/.capture-garment-motion.mjs
+/tools/.encode-garment-motion.py

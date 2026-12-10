@@ -5,101 +5,113 @@
       "sex": "female",
       "level": 1,
       "ratio": 0.28,
-      "beforeTriangles": 33371,
-      "afterTriangles": 9746,
-      "sourceSha256": "955e4006453dd48a4bd2bca05929a53fa9507457a105399b54395576ec474656",
-      "sha256": "feec93005ad8b4d20c9fea6d3ea4c60c1557a69003edda86c5f15af880c4a013",
-      "file": "apps/web-tour/public/assets/authored/people/crowd/hero_female_lod1.glb",
-      "blend": "content/source-assets/characters/crowd-female-lod1.blend",
       "skinWeightAudit": [
         {
           "mesh": "base",
-          "p99ErrorMetres": 2.4103908385003145e-07,
-          "maxErrorMetres": 0.002990922668321121,
+          "p99ErrorMetres": 4.893988190103118e-05,
+          "maxErrorMetres": 0.0013975896056313895,
           "fourInfluences": true
         },
         {
           "mesh": "linen-bodice",
-          "p99ErrorMetres": 0.0001662701307908955,
-          "maxErrorMetres": 0.0031892009935367703,
+          "p99ErrorMetres": 0.0014036429669974765,
+          "maxErrorMetres": 0.002665734042122677,
           "fourInfluences": false
         },
         {
           "mesh": "wrapped-linen",
-          "p99ErrorMetres": 0.0033146693684332844,
-          "maxErrorMetres": 0.018063820996073465,
+          "p99ErrorMetres": 0.0031927043939974087,
+          "maxErrorMetres": 0.02774706326412892,
           "fourInfluences": false
         }
-      ]
+      ],
+      "beforeTriangles": 28512,
+      "afterTriangles": 8243,
+      "sourceSha256": "0e91898134fb7c9b14d261558306259132ec143a099d14cc13df0f1844ed5c08",
+      "sha256": "9df84d73196ff8f5f25f8ff206a54724b91fdc71fd2e165436ea0d97366fe140",
+      "file": "apps/web-tour/public/assets/authored/people/crowd/hero_female_lod1.glb",
+      "blend": "content/source-assets/garment-finish/female-lod1.blend"
     },
     {
       "sex": "female",
       "level": 2,
       "ratio": 0.06,
-      "beforeTriangles": 33371,
-      "afterTriangles": 2638,
-      "sourceSha256": "955e4006453dd48a4bd2bca05929a53fa9507457a105399b54395576ec474656",
-      "sha256": "58a573756ebd6dc9815d814580f5ad7b642e866b836f2b2c4697800ce77c4904",
-      "file": "apps/web-tour/public/assets/authored/people/crowd/hero_female_lod2.glb",
-      "blend": "content/source-assets/characters/crowd-female-lod2.blend",
       "skinWeightAudit": [
         {
           "mesh": "base",
-          "p99ErrorMetres": 0.00012626881284790866,
-          "maxErrorMetres": 0.0015369155253222573,
+          "p99ErrorMetres": 0.000302589411557482,
+          "maxErrorMetres": 0.0038455150453500383,
           "fourInfluences": true
         },
         {
           "mesh": "linen-bodice",
-          "p99ErrorMetres": 0.001104422012513007,
-          "maxErrorMetres": 0.0031892009935367703,
+          "p99ErrorMetres": 0.002070716983670281,
+          "maxErrorMetres": 0.004083223450854899,
           "fourInfluences": false
         },
         {
           "mesh": "wrapped-linen",
-          "p99ErrorMetres": 0.006263157198756823,
-          "maxErrorMetres": 0.012224608623538786,
+          "p99ErrorMetres": 0.008663797755167475,
+          "maxErrorMetres": 0.020900893017468617,
           "fourInfluences": false
         }
-      ]
+      ],
+      "beforeTriangles": 28512,
+      "afterTriangles": 1918,
+      "sourceSha256": "0e91898134fb7c9b14d261558306259132ec143a099d14cc13df0f1844ed5c08",
+      "sha256": "3c63897074b2172af4056cafa9dfd199ad3dc6d56cf12bb8f5baadb3ea898af3",
+      "file": "apps/web-tour/public/assets/authored/people/crowd/hero_female_lod2.glb",
+      "blend": "content/source-assets/garment-finish/female-lod2.blend"
     },
     {
       "sex": "male",
       "level": 1,
       "ratio": 0.28,
-      "beforeTriangles": 30594,
-      "afterTriangles": 8971,
-      "sourceSha256": "41850a5e815ca504da76508ade0f88fda683052a8cf54ed34c30056297c36c2a",
-      "sha256": "fba694c245398e8194b5d6a48185960462af7529cf11619e3e05445e99ed8936",
-      "file": "apps/web-tour/public/assets/authored/people/crowd/hero_male_lod1.glb",
-      "blend": "content/source-assets/characters/crowd-male-lod1.blend",
       "skinWeightAudit": [
         {
           "mesh": "base",
-          "p99ErrorMetres": 2.3252873140221522e-07,
-          "maxErrorMetres": 0.0036433833533157773,
+          "p99ErrorMetres": 0.00014969060267898827,
+          "maxErrorMetres": 0.003048502749003902,
           "fourInfluences": true
+        },
+        {
+          "mesh": "wrapped-linen",
+          "p99ErrorMetres": 2.4088412646490515e-05,
+          "maxErrorMetres": 0.001566555920254516,
+          "fourInfluences": false
         }
-      ]
+      ],
+      "beforeTriangles": 29544,
+      "afterTriangles": 8735,
+      "sourceSha256": "f0c0b1f5ba3b47b45bfd34cd1d1274019f54edd978afd07db2776adb793ad0ad",
+      "sha256": "bc0f817dab610a7db9dbb6a58c41ea5270b84c5af5ef74a640ac67ea948959d8",
+      "file": "apps/web-tour/public/assets/authored/people/crowd/hero_male_lod1.glb",
+      "blend": "content/source-assets/garment-finish/male-lod1.blend"
     },
     {
       "sex": "male",
       "level": 2,
       "ratio": 0.06,
-      "beforeTriangles": 30594,
-      "afterTriangles": 2365,
-      "sourceSha256": "41850a5e815ca504da76508ade0f88fda683052a8cf54ed34c30056297c36c2a",
-      "sha256": "a0f1865d97cf777ffac84efb7e51e28f706107dab9d47987761185b629081ca5",
-      "file": "apps/web-tour/public/assets/authored/people/crowd/hero_male_lod2.glb",
-      "blend": "content/source-assets/characters/crowd-male-lod2.blend",
       "skinWeightAudit": [
         {
           "mesh": "base",
-          "p99ErrorMetres": 0.00014283434163021662,
-          "maxErrorMetres": 0.0033064629621304665,
+          "p99ErrorMetres": 0.0005113747131534622,
+          "maxErrorMetres": 0.0042577181863518825,
           "fourInfluences": true
+        },
+        {
+          "mesh": "wrapped-linen",
+          "p99ErrorMetres": 1.386771063969036e-07,
+          "maxErrorMetres": 0.0001668697478944071,
+          "fourInfluences": false
         }
-      ]
+      ],
+      "beforeTriangles": 29544,
+      "afterTriangles": 2204,
+      "sourceSha256": "f0c0b1f5ba3b47b45bfd34cd1d1274019f54edd978afd07db2776adb793ad0ad",
+      "sha256": "359133b58601ac108e700bd5dd362ad030307ea15a132bc0446346b9159a3881",
+      "file": "apps/web-tour/public/assets/authored/people/crowd/hero_male_lod2.glb",
+      "blend": "content/source-assets/garment-finish/male-lod2.blend"
     }
   ]
 }
