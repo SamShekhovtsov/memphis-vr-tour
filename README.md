@@ -62,3 +62,22 @@ The accepted character geometry, positions, behavior, district and cameras are l
 ## Character action and motion steps 5–6 — 27 October 2026
 
 These are the user-clarified character steps: asymmetric authored contact/observation gestures, then coordinated body/idle motion, blinks and a measured six-resident interpolation pilot. They are not the older street roadmap's shadow/human-upgrade numbers. Population, task decisions, positions, route, district and cameras remain locked. [Matched images,30-second before/after previews and performance](docs/design/character-actions-steps-5-6-2026-10-27.md). HD4600 median/p95: balanced40.3/67.1→39.9/69.1ms; cinematic62.4/124.8→59.2/115.3ms. No added draws; pose texture storage +12.23MiB. No deployment.
+## Investor briefing page
+
+The responsive HTML edition of the approved investor brief is served at
+`/pages/investor_briefing.html`. Its source is
+`apps/web-tour/public/pages/investor_briefing.html`; the stylesheet, 20 extracted
+images and downloadable original PDF are in the adjacent `investor-briefing/`
+directory. The page retains the October 2026 brief's claims and source dates.
+
+Vite copies these public files unchanged into `apps/web-tour/dist/pages/` during
+the web build. Deploy the complete `apps/web-tour/dist` directory through the
+existing hosting workflow, or copy `public/pages/` to an existing static site's
+`/pages/` directory for a page-only update. Preserve the asset subdirectory and
+serve real files before any SPA fallback. No application route, API or JavaScript
+bundle is required for the briefing.
+
+The assets are intentionally checked in despite the general image ignore rule.
+To re-extract them after an approved PDF replacement, use Python with `pypdf`:
+`python tools/export-investor-brief-assets.py`. Review the fixed page/image mapping
+and HTML content if the PDF changes. Normal website builds do not require Python.

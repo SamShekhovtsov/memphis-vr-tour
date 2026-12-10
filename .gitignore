@@ -22,6 +22,9 @@
 **/*.gif
 **/*.webp
 
+# Investor briefing: intentional static images extracted from the approved PDF.
+!apps/web-tour/public/pages/investor-briefing/*.jpg
+
 # Generated asset workspaces.
 **/content/generated/
 **/content/processed/*
